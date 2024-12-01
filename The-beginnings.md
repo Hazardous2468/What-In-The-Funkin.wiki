@@ -1,1 +1,1 @@
-TEMP
+Section dedicated to explaining the basics of modcharting. What is an ease? What is an add? etc
