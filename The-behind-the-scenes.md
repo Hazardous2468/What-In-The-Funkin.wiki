@@ -1,0 +1,1 @@
+Section dedicated to explaining how the magic works behind the scenes (source code)
