@@ -7,7 +7,7 @@ For example: "drunk--3" will make the right column have the drunk modifier, all 
 
 In the event of wanting to modify a submod of a lane specific modifier, you will do: "drunk--3__speed"  
 
-## Every Modifier available
+## Every Modifier available (WIP)
 
 **SpeedMod**  
 
