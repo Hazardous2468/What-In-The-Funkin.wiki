@@ -1,3 +1,14 @@
+
+To access a submod, add "__" at the end of a mod name and then add the submod.  
+For example: "drunk__speed" will allow you to control the speed submod of the drunk modifier.
+
+To make any mod column-specific, add a "--" followed by a number between 0-3.  
+For example: "drunk--3" will make the right column have the drunk modifier, all other columns will be unaffected.  
+
+In the event of wanting to modify a submod of a lane specific modifier, you will do: "drunk--3__speed"  
+
+## Every Modifier available
+
 **SpeedMod**  
 
 A multiplier on the song's scroll speed. Defaults to 1.0.  
