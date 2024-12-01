@@ -1,2 +1,0 @@
-HAXE SCRIPT
-AAA
