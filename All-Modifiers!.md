@@ -123,10 +123,10 @@ Makes the receptors a bit tipsy (makes them move up and down)
 Same as tipsy, but uses *TAN* for it's math.
 
 ### **WaveyX, WaveyY, WaveyZ, WaveyAngle, WaveyScale, WaveyScaleX, WaveyScaleY, WaveySkewX, WaveySkewY**  
-Makes the strums move like a wave. Similar to drunk but doesn't apply to the notes.
-Use the "speed" submod to change the speed of the effect.  
-Use the "desync" submod to change the timing desync between each column.  Default is 
-Use the "time_add" submod to add to the internal timer. Useful for slowing or speeding up the effect dynamically.  
+Makes the strums move like a wave. Similar to drunk but doesn't apply to the notes.  
+Use the "speed" submod to change the speed of the effect. Default value is 1   
+Use the "desync" submod to change the timing desync between each column.  Default value is 0.2    
+Use the "time_add" submod to add to the internal timer. Useful for slowing or speeding up the effect dynamically. Default value is 0     
 ![WaveyX](https://github.com/user-attachments/assets/9acda721-ee0a-4400-b717-6022cf3bb351)
 
 
