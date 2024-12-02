@@ -36,7 +36,8 @@ Controls the distance from the receptors the notes will spawn. This works as a m
 Same thing as above but for when the notes go _past_ the receptors.  
 
 ### **Alpha, AlphaNote, AlphaHold, AlphaSplash, AlphaHoldCover**  
-Controls the opacity of the notes.
+Controls the opacity of the notes.  
+So a value of "1" will make the note completely invisible, with 0 being completely visible. Note that these values can stack. 
 
 ### **Stealth**  
 Makes the notes fade out in a similar way to NotITG (with stealth glow)!  
