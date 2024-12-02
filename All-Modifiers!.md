@@ -23,6 +23,58 @@ Same thing as above but for when the notes go _past_ the receptors.
 **Alpha, AlphaNote, AlphaHold, AlphaSplash, AlphaHoldCover**  
 Controls the opacity of the notes.
 
+**Stealth**  
+Makes the notes fade out in a similar way to NotITG (with stealth glow)!  
+Does not affect the strums.  
+Use the "noglow" submod to disable the stealth glow effect.  
+Use the "stealthpastreceptors" submod to make this modifier still work past the receptors.  
+
+**HoldStealth**  
+Stealth only applied to the holds
+
+**StrumStealth**  
+Stealth only applied to the strums.
+
+**Dark**  
+Same as StrumStealth but without the stealth glow
+
+**StealthGlowRed, StealthGlowGreen, StealthGlowBlue**  
+Control the colour of the stealth glow effect! Goes from 0 - 1.  
+So if you want a yellow glow, you would do:   
+`StealthGlowRed - 1, StealthGlowGreen - 1, StealthGlowBlue - 0  `
+
+**Hidden**  
+The notes fade out as they reach the receptors.  
+Use the "noglow" submod to disable the stealth glow effect.  
+Use the "start" submod to define where the effect starts in terms of distance away from the strums. Default value is 500.  
+Use the "end" submod to define when the effect ends (when the notes fully fade out). Default value is 300.  
+Use the "offset" submod to offset the entire effect, pushing it to happen earlier or later.  
+Use the "stealthpastreceptors" submod to make this modifier still work past the receptors.  
+
+**Sudden**  
+The start invisible, before suddenly fading in close to the receptors.
+Use the "noglow" submod to disable the stealth glow effect.  
+Use the "start" submod to define where the effect starts in terms of distance away from the strums. Default value is 500.  
+Use the "end" submod to define when the effect ends (when the notes fully fade in). Default value is 300.  
+Use the "offset" submod to offset the entire effect, pushing it to happen earlier or later.  
+Use the "stealthpastreceptors" submod to make this modifier still work past the receptors.  
+
+**Vanish**  
+A combination of both Hidden and Sudden where the notes start visible, go invisible, then reappear right before the strums.  
+Use the "noglow" submod to disable the stealth glow effect.  
+Use the "start" submod to define where the effect starts in terms of distance away from the strums. Default value is 475.  
+Use the "size" submod to define how quickly the notes fade in and out. Default value is 195.  
+Use the "end" submod to define when the effect ends (when the notes fade back in). Default value is 125.  
+Use the "offset" submod to offset the entire effect, pushing it to happen earlier or later.  
+Use the "stealthpastreceptors" submod to make this modifier still work past the receptors.  
+
+
+**Blink**  
+Notes appear and disappear automatically on the beat.  
+Use the "noglow" submod to disable the stealth glow effect.  
+Use the "speed" submod to control the speed of the effect.  
+Use the "offset" submod to offset the entire effect, pushing it to happen earlier or later in beats.  
+Use the "stealthpastreceptors" submod to make this modifier still work past the receptors.  
 
 **Drunk,
 DrunkY,
@@ -34,10 +86,13 @@ DrunkScaleY,
 DrunkSkewX,
 DrunkSkewY**  
 Makes the notes sway from side to side!  
-Use the "speed" submod to change the speed of the effect.  
-Use the "mult" submod to change the amplitude of the effect?  
-Use the "desync" submod to change the timing desync between each column.  
-Use the "time_add" submod to add to the internal timer. Useful for slowing or speeding up the effect dynamically.
+Use the "speed" submod to change the speed of the effect. Default value is 1.  
+Use the "mult" submod to change the amplitude of the effect? Default value is 1  
+Use the "desync" submod to change the timing desync between each column. Default value is 0.2  
+Use the "time_add" submod to add to the internal timer. Useful for slowing or speeding up the effect dynamically.    
+Set the "timertype" submod to 1 to use beat time instead of song time.  
+Set the "sine" submod to 1 to use sine instead of cosine.  
+
 
 
 **TanDrunk,
@@ -61,6 +116,12 @@ TanTipsyZ,
 TanTipsyAngle, 
 TanTipsyScale**  
 Same as tipsy, but uses *TAN* for it's math.
+
+**WaveyX, WaveyY, WaveyZ, WaveyAngle, WaveyScale, WaveySkewX, WaveySkewY**  
+Makes the strums move like a wave. Similar to drunk but doesn't apply to the notes.
+Use the "speed" submod to change the speed of the effect.  
+Use the "desync" submod to change the timing desync between each column.  Default is 
+Use the "time_add" submod to add to the internal timer. Useful for slowing or speeding up the effect dynamically.
 
 **Beat,					
 BeatY,
