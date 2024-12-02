@@ -1,3 +1,5 @@
+### Press CTRL in freeplay to open the Meta Mods menu!
+
 ### Pause Hotkeys:
 - Press 4 in the pause screen to toggle practice mode.  
 - Press 5 in the pause screen to toggle botplay.  
