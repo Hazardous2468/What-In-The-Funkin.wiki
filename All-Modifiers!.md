@@ -1,7 +1,6 @@
 **Mods left to add:**
 Offset mods,
 Attenuate,
-Orient,
 Spiral,
 Linear,
 Circ,
@@ -222,6 +221,9 @@ Same as the Rotate modifiers, but without rotating the incoming direction of the
 **NotesRotateX, NotesRotateY, NotesRotateZ**  
 Same as the Rotate modifiers, but without rotating the strums (only rotates the incoming direction of the notes). Can look kinda funky.
 
+**Orient**  
+The arrows will face towards the direction of travel!
+
 **Reverse**  
 Changes the scroll direction of the notes!  
 So Upscroll becomes downscroll, and vice versa!
@@ -379,6 +381,7 @@ Disables a small optimization with holds. You shouldn't really need this mod tbh
 
 **MathCutOff**
 
-**Old3DHolds**
+**Old3DHolds**  
+Use the old way holds handled 3D render mode... where they didn't and just used the scale trick to fake it instead.
 
 **InvertModValues**
