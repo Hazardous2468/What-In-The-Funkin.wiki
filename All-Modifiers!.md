@@ -1,6 +1,5 @@
 **Mods left to add:**
 Offset mods,
-Attenuate,
 Spiral,
 Linear,
 Circ,
@@ -66,14 +65,16 @@ Use the "start" submod to define where the effect starts in terms of distance aw
 Use the "end" submod to define when the effect ends (when the notes fully fade out). Default value is 300.  
 Use the "offset" submod to offset the entire effect, pushing it to happen earlier or later.  
 Use the "stealthpastreceptors" submod to make this modifier still work past the receptors.  
+![Hidden](https://github.com/user-attachments/assets/896b1771-0127-48d8-bb5f-beaae230b0e3)
 
 ### **Sudden**  
-The start invisible, before suddenly fading in close to the receptors.
+The notes start invisible, before suddenly fading in close to the receptors.
 Use the "noglow" submod to disable the stealth glow effect.  
 Use the "start" submod to define where the effect starts in terms of distance away from the strums. Default value is 500.  
 Use the "end" submod to define when the effect ends (when the notes fully fade in). Default value is 300.  
 Use the "offset" submod to offset the entire effect, pushing it to happen earlier or later.  
 Use the "stealthpastreceptors" submod to make this modifier still work past the receptors.  
+![Sudden](https://github.com/user-attachments/assets/b106128b-182f-4ccb-9e2e-f70a5efa709a)
 
 ### **Vanish**  
 A combination of both Hidden and Sudden where the notes start visible, go invisible, then reappear right before the strums.  
@@ -104,6 +105,7 @@ Use the "desync" submod to change the timing desync between each column. Default
 Use the "time_add" submod to add to the internal timer. Useful for slowing or speeding up the effect dynamically.    
 Set the "timertype" submod to 1 to use beat time instead of song time.  
 Set the "sine" submod to 1 to use sine instead of cosine.  
+![Drunk](https://github.com/user-attachments/assets/bd37f7bf-85cb-489c-b074-c239702e3a84)
 
 
 
@@ -115,6 +117,7 @@ Same as the drunk modifier but instead uses *TAN* for it's math.
 
 ### **Tipsy, TipsyX, TipsyZ, TipsyAngle, TipsyScale, TipsySkewX, TipsySkewY**  
 Makes the receptors a bit tipsy (makes them move up and down)  
+![Tipsy](https://github.com/user-attachments/assets/e39ec58f-f717-4e10-ae08-58cb8badee0c)
 
 ### **TanTipsy, TanTipsyX, TanTipsyZ, TanTipsyAngle, TanTipsyScale**  
 Same as tipsy, but uses *TAN* for it's math.
@@ -123,7 +126,9 @@ Same as tipsy, but uses *TAN* for it's math.
 Makes the strums move like a wave. Similar to drunk but doesn't apply to the notes.
 Use the "speed" submod to change the speed of the effect.  
 Use the "desync" submod to change the timing desync between each column.  Default is 
-Use the "time_add" submod to add to the internal timer. Useful for slowing or speeding up the effect dynamically.
+Use the "time_add" submod to add to the internal timer. Useful for slowing or speeding up the effect dynamically.  
+![WaveyX](https://github.com/user-attachments/assets/9acda721-ee0a-4400-b717-6022cf3bb351)
+
 
 ### **TanWaveyX, TanWaveyY, TanWaveyZ, TanWaveyAngle, TanWaveyScale, TanWaveySkewX, TanWaveySkewY**  
 Same as the Wavey modifiers but uses Tan instead.
@@ -142,10 +147,17 @@ Use the "steps" submod to control the resolution.
 
 ### **Tornado, TornadoY, TornadoZ, TornadoScale, TornadoAngle**  
 Makes the notes approach the receptors in a tornado like fashion?
-Use the "speed" submod to control it's speed / mult / amplitude?
+Use the "speed" submod to control it's speed / mult / amplitude? Default value is 3.
+![Tornado](https://github.com/user-attachments/assets/5334048c-fdc4-4a89-a74b-1a55fc33d1a8)
+
 
 ### **TanTornado, TanTornadoY, TanTornadoZ, TanTornadoScale, TanTornadoAngle**  
 Same as the regular Tornado modifier but uses TAN instead.
+
+### **Attenuate**  
+![Attenuate](https://github.com/user-attachments/assets/9cc531c1-b359-4eec-b589-b05c4b4dad6a)
+
+
 
 ### **Tiny, TinyX, TinyY, TinyZ**  
 Makes the notes smaller. Value of 1 will *always* try to make the notes at 0 scale.  
@@ -186,10 +198,14 @@ Same as the ConfusionOffset mods, but instead is only applied to the notes. Usef
 
 ### **RotateX, RotateY, RotateZ**  
 Rotates the playfield! Value is in degrees  
-Use the "offset_x" and "offset_y" submods to alter the point of rotation's position.
+Use the "offset_x" and "offset_y" submods to alter the point of rotation's position.  
+![Rotate modifiers](https://github.com/user-attachments/assets/ea920c5b-318d-45ac-b65b-e761e70357f4)
+
 
 ### **StrumRotateX, StrumRotateY, StrumRotateZ**  
-Same as the Rotate modifiers, but without rotating the incoming direction of the notes.
+Same as the Rotate modifiers, but without rotating the incoming direction of the notes.  
+![StrumRotate modifiers](https://github.com/user-attachments/assets/ae09135f-a642-41e7-983f-97b0853df9b4)
+
 
 ### **NotesRotateX, NotesRotateY, NotesRotateZ**  
 Same as the Rotate modifiers, but without rotating the strums (only rotates the incoming direction of the notes). Can look kinda funky.
@@ -199,22 +215,29 @@ The arrows will face towards the direction of travel!
 
 ### **Reverse**  
 Changes the scroll direction of the notes!  
-So Upscroll becomes downscroll, and vice versa!
+So Upscroll becomes downscroll, and vice versa!  
+![Reverse](https://github.com/user-attachments/assets/226386fc-7d60-48b7-a4f0-51ab36c23ec8)
 
 
 ### **Invert**  
 [Left Down Up Right] will become [Down Left Right Up]  
+![Invert](https://github.com/user-attachments/assets/73499fcb-5594-434d-ab22-bfac3f1697da)
 
 ### **Flip**  
 [Left Down Up Right] will become [Down Left Right Up]  
+![Flip](https://github.com/user-attachments/assets/1c184519-565c-488a-9a70-df9405b9599b)
 
 ### **VideoGames**  
 [Left Down Up Right] will become [Down Left Right Up]  
+![VideoGames](https://github.com/user-attachments/assets/f8077877-3ed5-4120-a0d7-df2cf207bda7)
+
+
 
 ### **Blacksphere, BlacksphereFlip**  
 Makes the receptors spin around one another! Mod value is in degrees.  
 Set the "variant" submod to 1 to use the cross variant instead of the alternate variant (the default).  
 Use the "speedeffect" submod to control how the spinning effects the scroll speed. By default is set to 1 and is used to try and keep the arrows properly aligned on the y axis.  
+![BlackSphere](https://github.com/user-attachments/assets/a7fc9621-b4f4-41e6-bffe-9f600a258017)
 
 
 ### **Centered**  
@@ -223,7 +246,7 @@ Moves the strums towards the center, so a value of 1 means the notes are at the 
 ### **CenterNotes**  
 
 
-**CenterX**  
+### **CenterX**  
 Moves the strums towards the center of the screen on the x axis instead of the y axis.
 
 ### **Drive**  
