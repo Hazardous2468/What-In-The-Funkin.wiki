@@ -1,3 +1,20 @@
+**Mods left to add:**
+Offset mods,
+Attenuate,
+Orient,
+Spiral,
+Linear,
+Circ,
+Square,
+ZigZag,
+Saw,
+Bounce + CosBounce + tanBounce,
+Bumpy + cos + tan,
+Cosecant,  
+mathcutoff explain,
+
+
+
 
 To access a submod, add "__" at the end of a mod name and then add the submod.  
 For example: "drunk__speed" will allow you to control the speed submod of the drunk modifier.
@@ -39,7 +56,7 @@ Stealth only applied to the strums.
 Same as StrumStealth but without the stealth glow
 
 **StealthGlowRed, StealthGlowGreen, StealthGlowBlue**  
-Control the colour of the stealth glow effect! Goes from 0 - 1.  
+Control the color of the stealth glow effect! Goes from 0 - 1.  
 So if you want a yellow glow, you would do:   
 `StealthGlowRed - 1, StealthGlowGreen - 1, StealthGlowBlue - 0  `
 
@@ -76,10 +93,14 @@ Use the "speed" submod to control the speed of the effect.
 Use the "offset" submod to offset the entire effect, pushing it to happen earlier or later in beats.  
 Use the "stealthpastreceptors" submod to make this modifier still work past the receptors.  
 
+**NoteRed, NoteGreen, NoteBlue, StrumRed, StrumGreen, StrumBlue**  
+For tinting the notes or receptors.
+
+
 **Drunk,
 DrunkY,
 DrunkZ,
-DrunkAngle,
+DrunkAngle, DrunkAngleX, DrunkAngleY,
 DrunkScale,
 DrunkScaleX,
 DrunkScaleY,
@@ -117,16 +138,20 @@ TanTipsyAngle,
 TanTipsyScale**  
 Same as tipsy, but uses *TAN* for it's math.
 
-**WaveyX, WaveyY, WaveyZ, WaveyAngle, WaveyScale, WaveySkewX, WaveySkewY**  
+**WaveyX, WaveyY, WaveyZ, WaveyAngle, WaveyScale, WaveyScaleX, WaveyScaleY, WaveySkewX, WaveySkewY**  
 Makes the strums move like a wave. Similar to drunk but doesn't apply to the notes.
 Use the "speed" submod to change the speed of the effect.  
 Use the "desync" submod to change the timing desync between each column.  Default is 
 Use the "time_add" submod to add to the internal timer. Useful for slowing or speeding up the effect dynamically.
 
+**TanWaveyX, TanWaveyY, TanWaveyZ, TanWaveyAngle, TanWaveyScale, TanWaveySkewX, TanWaveySkewY**  
+Same as the Wavey modifiers but uses Tan instead.
+
+
 **Beat,					
 BeatY,
 BeatZ,
-BeatAngle,
+BeatAngle, BeatAngleX, BeatAngleY, 
 BeatScale,
 BeatScaleX,
 BeatScaleY,
@@ -249,6 +274,15 @@ Makes the position snap to the nearest value?
 **SnapStrum, SnapStrumX, SnapStrumY, SnapStrumZ**  
 Same as the Snap modifier but only for the strums.
 
+**Brake**  
+The notes slow down as they approach the receptors.
+
+**Boost**  
+The notes speed up as they approach the receptors.
+
+**Wave**  
+The notes slow down and speed up as they approach the receptors?
+May be tweaked in the future to be more accurate to NotITG.
 
 **SpiralHolds**  
 Makes the holds face the direction of travel. Useful for when a hold is coming from the side. Will also make the hold cover face towards the hold.
@@ -262,9 +296,6 @@ Makes the holds point completely straight on the vertical axis.
 **Grain**  
 The value used to calculate the resolution of the holds. Higher values means lower resolution, and lower values make the holds more detailed.
 Default value is 82.
-
-**NoHoldMathShortcut**  
-Disables a small optimization with holds. You shouldn't really need this mod tbh lol
 
 **zSort**  
 Handles how Z Sorting is handled.  
@@ -285,4 +316,69 @@ Defines the culling behavior to use while in 3D mode.
 -1: Cull Front faces.  
 -2: Back face will always show.  
 
+**ArrowPath**  
+Controls the opacity of the arrowpath.  
+The arrowpath is like a sustain is stuck at the receptors, used to visualize the path the notes take as they approach the receptors.  
 
+**ArrowPathWidth**  
+Controls the width of the arrowpath.  
+1 is the default value, making it the width of a regular hold, 2 is double the width of a regular hold.
+
+**ArrowPathLength**  
+The length of the arrowpath in MS
+
+**ArrowPathBackLength**  
+The length of the arrowpath in MS going BACKWARDS.
+
+**ArrowPathRed, ArrowPathGreen, ArrowPathBlue**  
+Color the arrowpath!  
+Values are between 0-1, like stealth glow coloring.
+
+**ArrowPathGrain**  
+Same as the grain modifier but for the arrowpath. Default is 90.
+
+**ArrowPathStraightHolds**  
+Same as the StraightHolds modifier but for the arrowpath.
+
+**ArrowPath_NotITG**  
+Changes the arrowpath to use drawLines instead of a hold. Not recommended as this method nukes performance.
+
+**CustomPath**  
+A modifier which allows you to use your own custom path!  
+See the dedicated help page for CustomPath for more information.  
+
+***
+
+**DebugX, DebugY**  
+Control the position of the mod debug information.
+
+**DebugAlpha**  
+Controls the alpha of the debug text, with 1 making the debug text be fully hidden.  
+When hidden, will prevent the text from updating so use this to hide the text instead of moving it off screen for performance!
+
+**DebugShowZeroValueMods**  
+When enabled, will display all the modifiers regardless if they're active or not.
+
+**DebugShowSubMods**  
+When enabled, every modifier will also display their submodifiers.
+
+**DebugShowExtra**  
+When enabled, shows some additional mods that are otherwise not shown in the modifier list such as Grain, DebugX, etc
+
+**DebugShowLaneMods**  
+When enabled, will show lane specific modifiers.
+
+**DebugShowAll**  
+When enabled, show EVERYTHING!
+
+**OldStealthHolds**  
+Use this modifier to swap to the old way holds were handled with stealth mods (appearing all as one!)
+
+**NoHoldMathShortcut**  
+Disables a small optimization with holds. You shouldn't really need this mod tbh lol
+
+**MathCutOff**
+
+**Old3DHolds**
+
+**InvertModValues**
