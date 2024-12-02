@@ -9,8 +9,7 @@ ZigZag,
 Saw,
 Bounce + CosBounce + tanBounce,
 Bumpy + cos + tan,
-Cosecant,  
-mathcutoff explain,
+Cosecant  
 
 
 
@@ -353,6 +352,8 @@ Use this modifier to swap to the old way holds were handled with stealth mods (a
 Disables a small optimization with holds. You shouldn't really need this mod tbh lol
 
 ### **MathCutOff**
+When the arrow's distance is greater then this number, it will not calculate any modifier math.  
+Very useful for optimization!
 
 ### **Old3DHolds**  
 Use the old way holds handled 3D render mode... where they didn't and just used the scale trick to fake it instead.
