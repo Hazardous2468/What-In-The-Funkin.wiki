@@ -25,41 +25,41 @@ In the event of wanting to modify a submod of a lane specific modifier, you will
 
 ## Every Modifier available (WIP)
 
-**SpeedMod**  
+### **SpeedMod**  
 
 A multiplier on the song's scroll speed. Defaults to 1.0.  
   
   
-**DrawDistance**  
+### **DrawDistance**  
 Controls the distance from the receptors the notes will spawn. This works as a multiplier from the base value... kind of
 0 is the normal render distance, 1 is double, -1 is no render distance.  
-**DrawDistanceBack**  
+### **DrawDistanceBack**  
 Same thing as above but for when the notes go _past_ the receptors.  
 
-**Alpha, AlphaNote, AlphaHold, AlphaSplash, AlphaHoldCover**  
+### **Alpha, AlphaNote, AlphaHold, AlphaSplash, AlphaHoldCover**  
 Controls the opacity of the notes.
 
-**Stealth**  
+### **Stealth**  
 Makes the notes fade out in a similar way to NotITG (with stealth glow)!  
 Does not affect the strums.  
 Use the "noglow" submod to disable the stealth glow effect.  
 Use the "stealthpastreceptors" submod to make this modifier still work past the receptors.  
 
-**HoldStealth**  
+### **HoldStealth**  
 Stealth only applied to the holds
 
-**StrumStealth**  
+### **StrumStealth**  
 Stealth only applied to the strums.
 
-**Dark**  
+### **Dark**  
 Same as StrumStealth but without the stealth glow
 
-**StealthGlowRed, StealthGlowGreen, StealthGlowBlue**  
+### **StealthGlowRed, StealthGlowGreen, StealthGlowBlue**  
 Control the color of the stealth glow effect! Goes from 0 - 1.  
 So if you want a yellow glow, you would do:   
 `StealthGlowRed - 1, StealthGlowGreen - 1, StealthGlowBlue - 0  `
 
-**Hidden**  
+### **Hidden**  
 The notes fade out as they reach the receptors.  
 Use the "noglow" submod to disable the stealth glow effect.  
 Use the "start" submod to define where the effect starts in terms of distance away from the strums. Default value is 500.  
@@ -67,7 +67,7 @@ Use the "end" submod to define when the effect ends (when the notes fully fade o
 Use the "offset" submod to offset the entire effect, pushing it to happen earlier or later.  
 Use the "stealthpastreceptors" submod to make this modifier still work past the receptors.  
 
-**Sudden**  
+### **Sudden**  
 The start invisible, before suddenly fading in close to the receptors.
 Use the "noglow" submod to disable the stealth glow effect.  
 Use the "start" submod to define where the effect starts in terms of distance away from the strums. Default value is 500.  
@@ -75,7 +75,7 @@ Use the "end" submod to define when the effect ends (when the notes fully fade i
 Use the "offset" submod to offset the entire effect, pushing it to happen earlier or later.  
 Use the "stealthpastreceptors" submod to make this modifier still work past the receptors.  
 
-**Vanish**  
+### **Vanish**  
 A combination of both Hidden and Sudden where the notes start visible, go invisible, then reappear right before the strums.  
 Use the "noglow" submod to disable the stealth glow effect.  
 Use the "start" submod to define where the effect starts in terms of distance away from the strums. Default value is 475.  
@@ -85,26 +85,18 @@ Use the "offset" submod to offset the entire effect, pushing it to happen earlie
 Use the "stealthpastreceptors" submod to make this modifier still work past the receptors.  
 
 
-**Blink**  
+### **Blink**  
 Notes appear and disappear automatically on the beat.  
 Use the "noglow" submod to disable the stealth glow effect.  
 Use the "speed" submod to control the speed of the effect.  
 Use the "offset" submod to offset the entire effect, pushing it to happen earlier or later in beats.  
 Use the "stealthpastreceptors" submod to make this modifier still work past the receptors.  
 
-**NoteRed, NoteGreen, NoteBlue, StrumRed, StrumGreen, StrumBlue**  
+### **NoteRed, NoteGreen, NoteBlue, StrumRed, StrumGreen, StrumBlue**  
 For tinting the notes or receptors.
 
 
-**Drunk,
-DrunkY,
-DrunkZ,
-DrunkAngle, DrunkAngleX, DrunkAngleY,
-DrunkScale,
-DrunkScaleX,
-DrunkScaleY,
-DrunkSkewX,
-DrunkSkewY**  
+### **Drunk, DrunkY, DrunkZ, DrunkAngle, DrunkAngleX, DrunkAngleY, DrunkScale, DrunkScaleX, DrunkScaleY, DrunkSkewX, DrunkSkewY**  
 Makes the notes sway from side to side!  
 Use the "speed" submod to change the speed of the effect. Default value is 1.  
 Use the "mult" submod to change the amplitude of the effect? Default value is 1  
@@ -121,185 +113,166 @@ TanDrunkZ,
 TanDrunkAngle**  
 Same as the drunk modifier but instead uses *TAN* for it's math.
 
-**Tipsy, 
-TipsyX, 
-TipsyZ, 
-TipsyAngle, 
-TipsyScale, 
-TipsySkewX, 
-TipsySkewY**  
+### **Tipsy, TipsyX, TipsyZ, TipsyAngle, TipsyScale, TipsySkewX, TipsySkewY**  
 Makes the receptors a bit tipsy (makes them move up and down)  
 
-**TanTipsy, 
-TanTipsyX, 
-TanTipsyZ, 
-TanTipsyAngle, 
-TanTipsyScale**  
+### **TanTipsy, TanTipsyX, TanTipsyZ, TanTipsyAngle, TanTipsyScale**  
 Same as tipsy, but uses *TAN* for it's math.
 
-**WaveyX, WaveyY, WaveyZ, WaveyAngle, WaveyScale, WaveyScaleX, WaveyScaleY, WaveySkewX, WaveySkewY**  
+### **WaveyX, WaveyY, WaveyZ, WaveyAngle, WaveyScale, WaveyScaleX, WaveyScaleY, WaveySkewX, WaveySkewY**  
 Makes the strums move like a wave. Similar to drunk but doesn't apply to the notes.
 Use the "speed" submod to change the speed of the effect.  
 Use the "desync" submod to change the timing desync between each column.  Default is 
 Use the "time_add" submod to add to the internal timer. Useful for slowing or speeding up the effect dynamically.
 
-**TanWaveyX, TanWaveyY, TanWaveyZ, TanWaveyAngle, TanWaveyScale, TanWaveySkewX, TanWaveySkewY**  
+### **TanWaveyX, TanWaveyY, TanWaveyZ, TanWaveyAngle, TanWaveyScale, TanWaveySkewX, TanWaveySkewY**  
 Same as the Wavey modifiers but uses Tan instead.
 
 
-**Beat,					
-BeatY,
-BeatZ,
-BeatAngle, BeatAngleX, BeatAngleY, 
-BeatScale,
-BeatScaleX,
-BeatScaleY,
-BeatSpeed,
-BeatSkewX,
-BeatSkewY**  
+### **Beat, BeatY, BeatZ, BeatAngle, BeatAngleX, BeatAngleY, BeatScale, BeatScaleX, BeatScaleY, BeatSpeed, BeatSkewX, BeatSkewY**  
 The notes shuffle on every beat!  
 Use the "speed" submod to control how fast the notes will shuffle (1 is every beat (default), 2 is every half beat, 0.5 is every 2 beats, etc)
 Use the "mult" submod to control the amplitude of the effect?
 Use the "offset" submod to control the timing offset, based in beats. For example, if you want the effect to occur every 2nd beat, you can use the speed submod at a value of 0.5 (every 2 beats), and then add an offset of 1 (every 2nd beat).
 
-**Digital, DigitalY, DigitalZ, DigitalAngle, DigitalScale, DigitalSkewX, DigitalSkewY, DigitalSpeed**  
+### **Digital, DigitalY, DigitalZ, DigitalAngle, DigitalScale, DigitalSkewX, DigitalSkewY, DigitalSpeed**  
 Same as the bumpy modifier but with less resolution?  
 Use the "mult" submod to control the amplitude.  
 Use the "steps" submod to control the resolution.  
 
-**Tornado, TornadoY, TornadoZ, TornadoScale, TornadoAngle**  
+### **Tornado, TornadoY, TornadoZ, TornadoScale, TornadoAngle**  
 Makes the notes approach the receptors in a tornado like fashion?
 Use the "speed" submod to control it's speed / mult / amplitude?
 
-**TanTornado, TanTornadoY, TanTornadoZ, TanTornadoScale, TanTornadoAngle**  
+### **TanTornado, TanTornadoY, TanTornadoZ, TanTornadoScale, TanTornadoAngle**  
 Same as the regular Tornado modifier but uses TAN instead.
 
-**Tiny, TinyX, TinyY, TinyZ**  
+### **Tiny, TinyX, TinyY, TinyZ**  
 Makes the notes smaller. Value of 1 will *always* try to make the notes at 0 scale.  
 Negative values can be used to make the notes bigger!  
 
-**TinyStrum, TinyStrumX, TinyStrumY, TinyStrumZ**  
+### **TinyStrum, TinyStrumX, TinyStrumY, TinyStrumZ**  
 Same as tiny modifier but for the strums only.
 
-**TinyNote, TinyNoteX, TinyNoteY, TinyNoteZ**  
+### **TinyNote, TinyNoteX, TinyNoteY, TinyNoteZ**  
 Same as tiny modifier but for the notes only.
 
-**TinyHold**  
+### **TinyHold**  
 Same as tiny modifier but for the holds only.
 
-**NoteSkewX, NoteSkewY, StrumSkewX, StrumSkewY**  
+### **NoteSkewX, NoteSkewY, StrumSkewX, StrumSkewY**  
 Makes the notes skew!
 
-**Dizzy, Dizzy2**  
+### **Dizzy, Dizzy2**  
 Makes the arrows spin on the z axis as they approach the receptors.  
 
-**Roll, Roll2**  
+### **Roll, Roll2**  
 Makes the arrows spin on the x axis as they approach the receptors.  
 
-**Twirl, Twirl2**  
+### **Twirl, Twirl2**  
 Makes the arrows spin on the y axis as they approach the receptors.  
 
-**Confusion**  
+### **Confusion**  
 Makes the strums spin!  
 
-**ConfusionXOffset, ConfusionYOffset, ConfusionZOffset**  
+### **ConfusionXOffset, ConfusionYOffset, ConfusionZOffset**  
 Rotates the strums by this modifiers value.  
 Mod value is in degrees, so ConfusionZOffset at 180 will rotate the arrows 180 degrees (upside down).  
 To have proper rotation on the Y and X axis, use the 3D modifier.
 
-**NotesConfusionXOffset, NotesConfusionYOffset, NotesConfusionZOffset**  
+### **NotesConfusionXOffset, NotesConfusionYOffset, NotesConfusionZOffset**  
 Same as the ConfusionOffset mods, but instead is only applied to the notes. Useful for making the strums spin without screwing up arrow direction.  
 
 
-**RotateX, RotateY, RotateZ**  
+### **RotateX, RotateY, RotateZ**  
 Rotates the playfield! Value is in degrees  
 Use the "offset_x" and "offset_y" submods to alter the point of rotation's position.
 
-**StrumRotateX, StrumRotateY, StrumRotateZ**  
+### **StrumRotateX, StrumRotateY, StrumRotateZ**  
 Same as the Rotate modifiers, but without rotating the incoming direction of the notes.
 
-**NotesRotateX, NotesRotateY, NotesRotateZ**  
+### **NotesRotateX, NotesRotateY, NotesRotateZ**  
 Same as the Rotate modifiers, but without rotating the strums (only rotates the incoming direction of the notes). Can look kinda funky.
 
-**Orient**  
+### **Orient**  
 The arrows will face towards the direction of travel!
 
-**Reverse**  
+### **Reverse**  
 Changes the scroll direction of the notes!  
 So Upscroll becomes downscroll, and vice versa!
 
 
-**Invert**  
+### **Invert**  
 [Left Down Up Right] will become [Down Left Right Up]  
 
-**Flip**  
+### **Flip**  
 [Left Down Up Right] will become [Down Left Right Up]  
 
-**VideoGames**  
+### **VideoGames**  
 [Left Down Up Right] will become [Down Left Right Up]  
 
-**Blacksphere, BlacksphereFlip**  
+### **Blacksphere, BlacksphereFlip**  
 Makes the receptors spin around one another! Mod value is in degrees.  
 Set the "variant" submod to 1 to use the cross variant instead of the alternate variant (the default).  
 Use the "speedeffect" submod to control how the spinning effects the scroll speed. By default is set to 1 and is used to try and keep the arrows properly aligned on the y axis.  
 
 
-**Centered**  
+### **Centered**  
 Moves the strums towards the center, so a value of 1 means the notes are at the center of the screen.
 
-**CenterNotes**  
+### **CenterNotes**  
 
 
 **CenterX**  
 Moves the strums towards the center of the screen on the x axis instead of the y axis.
 
-**Drive**  
+### **Drive**  
 Applies the same math responsible for how the notes scroll to the receptors, onto the receptors! Feed it the correct value and you can create a driven drop! (The effect where the receptors approach the notes instead of the notes approaching the receptors)
 
-**Drive2**
+### **Drive2**
 Same as drive, but instead follows the path the notes take instead of going straight up.
 
-**Jump**
+### **Jump**
 Automatically does a driven drop which resets on every beat.
 
-**X, Y, YD, Z**  
+### **X, Y, YD, Z**  
 Moves the strums around in each axis. 
 YD is automatically multiplied by -1 for downscroll so it's useful to use over MoveY for supporting both scroll directions.
 
-**MoveX, MoveY, MoveYD, MoveZ**  
+### **MoveX, MoveY, MoveYD, MoveZ**  
 Moves the strums around in each axis. The difference being is that this movement uses the size of the arrows so setting "MoveX" to a value of 1 means moving the note to the right a whole arrow.
 MoveYD is automatically multiplied by -1 for downscroll so it's useful to use over MoveY for supporting both scroll directions.
 
-**Snap, SnapX, SnapY, SnapZ, SnapAngle**  
+### **Snap, SnapX, SnapY, SnapZ, SnapAngle**  
 Makes the position snap to the nearest value?
 
-**SnapStrum, SnapStrumX, SnapStrumY, SnapStrumZ**  
+### **SnapStrum, SnapStrumX, SnapStrumY, SnapStrumZ**  
 Same as the Snap modifier but only for the strums.
 
-**Brake**  
+### **Brake**  
 The notes slow down as they approach the receptors.
 
-**Boost**  
+### **Boost**  
 The notes speed up as they approach the receptors.
 
-**Wave**  
+### **Wave**  
 The notes slow down and speed up as they approach the receptors?
 May be tweaked in the future to be more accurate to NotITG.
 
-**SpiralHolds**  
+### **SpiralHolds**  
 Makes the holds face the direction of travel. Useful for when a hold is coming from the side. Will also make the hold cover face towards the hold.
 
-**LongHolds**  
+### **LongHolds**  
 Visually extends the length of the holds.
 
-**StraightHolds**  
+### **StraightHolds**  
 Makes the holds point completely straight on the vertical axis.
 
-**Grain**  
+### **Grain**  
 The value used to calculate the resolution of the holds. Higher values means lower resolution, and lower values make the holds more detailed.
 Default value is 82.
 
-**zSort**  
+### **zSort**  
 Handles how Z Sorting is handled.  
 -1: no zSort  
 0: Default z sorting  
@@ -307,10 +280,10 @@ Handles how Z Sorting is handled.
 This mod which can only be used by player 1.  
 Note: This modifier can cause some weird sorting behavior. This should be fixed in a later update.  
 
-**3D**  
+### **3D**  
 Enables the 3D renderer for notes, allowing them to properly rotate in 3D!
 
-**Cull, CullStrum, CullNote, CullSustain**  
+### **Cull, CullStrum, CullNote, CullSustain**  
 Defines the culling behavior to use while in 3D mode.  
 0: No culling.  
 1: Cull Back faces.  
@@ -318,70 +291,70 @@ Defines the culling behavior to use while in 3D mode.
 -1: Cull Front faces.  
 -2: Back face will always show.  
 
-**ArrowPath**  
+### **ArrowPath**  
 Controls the opacity of the arrowpath.  
 The arrowpath is like a sustain is stuck at the receptors, used to visualize the path the notes take as they approach the receptors.  
 
-**ArrowPathWidth**  
+### **ArrowPathWidth**  
 Controls the width of the arrowpath.  
 1 is the default value, making it the width of a regular hold, 2 is double the width of a regular hold.
 
-**ArrowPathLength**  
+### **ArrowPathLength**  
 The length of the arrowpath in MS
 
-**ArrowPathBackLength**  
+### **ArrowPathBackLength**  
 The length of the arrowpath in MS going BACKWARDS.
 
-**ArrowPathRed, ArrowPathGreen, ArrowPathBlue**  
+### **ArrowPathRed, ArrowPathGreen, ArrowPathBlue**  
 Color the arrowpath!  
 Values are between 0-1, like stealth glow coloring.
 
-**ArrowPathGrain**  
+### **ArrowPathGrain**  
 Same as the grain modifier but for the arrowpath. Default is 90.
 
-**ArrowPathStraightHolds**  
+### **ArrowPathStraightHolds**  
 Same as the StraightHolds modifier but for the arrowpath.
 
-**ArrowPath_NotITG**  
+### **ArrowPath_NotITG**  
 Changes the arrowpath to use drawLines instead of a hold. Not recommended as this method nukes performance.
 
-**CustomPath**  
+### **CustomPath**  
 A modifier which allows you to use your own custom path!  
 See the dedicated help page for CustomPath for more information.  
 
 ***
 
-**DebugX, DebugY**  
+### **DebugX, DebugY**  
 Control the position of the mod debug information.
 
-**DebugAlpha**  
+### **DebugAlpha**  
 Controls the alpha of the debug text, with 1 making the debug text be fully hidden.  
 When hidden, will prevent the text from updating so use this to hide the text instead of moving it off screen for performance!
 
-**DebugShowZeroValueMods**  
+### **DebugShowZeroValueMods**  
 When enabled, will display all the modifiers regardless if they're active or not.
 
-**DebugShowSubMods**  
+### **DebugShowSubMods**  
 When enabled, every modifier will also display their submodifiers.
 
-**DebugShowExtra**  
+### **DebugShowExtra**  
 When enabled, shows some additional mods that are otherwise not shown in the modifier list such as Grain, DebugX, etc
 
-**DebugShowLaneMods**  
+### **DebugShowLaneMods**  
 When enabled, will show lane specific modifiers.
 
-**DebugShowAll**  
+### **DebugShowAll**  
 When enabled, show EVERYTHING!
 
-**OldStealthHolds**  
+### **OldStealthHolds**  
 Use this modifier to swap to the old way holds were handled with stealth mods (appearing all as one!)
 
-**NoHoldMathShortcut**  
+### **NoHoldMathShortcut**  
 Disables a small optimization with holds. You shouldn't really need this mod tbh lol
 
-**MathCutOff**
+### **MathCutOff**
 
-**Old3DHolds**  
+### **Old3DHolds**  
 Use the old way holds handled 3D render mode... where they didn't and just used the scale trick to fake it instead.
 
-**InvertModValues**
+### **InvertModValues**
