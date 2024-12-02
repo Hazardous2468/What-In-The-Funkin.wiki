@@ -77,6 +77,69 @@ Use the "speed" submod to control how fast the notes will shuffle (1 is every be
 Use the "mult" submod to control the amplitude of the effect?
 Use the "offset" submod to control the timing offset, based in beats. For example, if you want the effect to occur every 2nd beat, you can use the speed submod at a value of 0.5 (every 2 beats), and then add an offset of 1 (every 2nd beat).
 
+**Digital, DigitalY, DigitalZ, DigitalAngle, DigitalScale, DigitalSkewX, DigitalSkewY, DigitalSpeed**  
+Same as the bumpy modifier but with less resolution?  
+Use the "mult" submod to control the amplitude.  
+Use the "steps" submod to control the resolution.  
+
+**Tornado, TornadoY, TornadoZ, TornadoScale, TornadoAngle**  
+Makes the notes approach the receptors in a tornado like fashion?
+Use the "speed" submod to control it's speed / mult / amplitude?
+
+**TanTornado, TanTornadoY, TanTornadoZ, TanTornadoScale, TanTornadoAngle**  
+Same as the regular Tornado modifier but uses TAN instead.
+
+**Tiny, TinyX, TinyY, TinyZ**  
+Makes the notes smaller. Value of 1 will *always* try to make the notes at 0 scale.  
+Negative values can be used to make the notes bigger!  
+
+**TinyStrum, TinyStrumX, TinyStrumY, TinyStrumZ**  
+Same as tiny modifier but for the strums only.
+
+**TinyNote, TinyNoteX, TinyNoteY, TinyNoteZ**  
+Same as tiny modifier but for the notes only.
+
+**TinyHold**  
+Same as tiny modifier but for the holds only.
+
+**NoteSkewX, NoteSkewY, StrumSkewX, StrumSkewY**  
+Makes the notes skew!
+
+**Dizzy, Dizzy2**  
+Makes the arrows spin on the z axis as they approach the receptors.  
+
+**Roll, Roll2**  
+Makes the arrows spin on the x axis as they approach the receptors.  
+
+**Twirl, Twirl2**  
+Makes the arrows spin on the y axis as they approach the receptors.  
+
+**Confusion**  
+Makes the strums spin!  
+
+**ConfusionXOffset, ConfusionYOffset, ConfusionZOffset**  
+Rotates the strums by this modifiers value.  
+Mod value is in degrees, so ConfusionZOffset at 180 will rotate the arrows 180 degrees (upside down).  
+To have proper rotation on the Y and X axis, use the 3D modifier.
+
+**NotesConfusionXOffset, NotesConfusionYOffset, NotesConfusionZOffset**  
+Same as the ConfusionOffset mods, but instead is only applied to the notes. Useful for making the strums spin without screwing up arrow direction.  
+
+
+**RotateX, RotateY, RotateZ**  
+Rotates the playfield! Value is in degrees  
+Use the "offset_x" and "offset_y" submods to alter the point of rotation's position.
+
+**StrumRotateX, StrumRotateY, StrumRotateZ**  
+Same as the Rotate modifiers, but without rotating the incoming direction of the notes.
+
+**NotesRotateX, NotesRotateY, NotesRotateZ**  
+Same as the Rotate modifiers, but without rotating the strums (only rotates the incoming direction of the notes). Can look kinda funky.
+
+**Reverse**  
+Changes the scroll direction of the notes!  
+So Upscroll becomes downscroll, and vice versa!
+
 
 **Invert**  
 [Left Down Up Right] will become [Down Left Right Up]  
@@ -87,6 +150,78 @@ Use the "offset" submod to control the timing offset, based in beats. For exampl
 **VideoGames**  
 [Left Down Up Right] will become [Down Left Right Up]  
 
+**Blacksphere, BlacksphereFlip**  
+Makes the receptors spin around one another! Mod value is in degrees.  
+Set the "variant" submod to 1 to use the cross variant instead of the alternate variant (the default).  
+Use the "speedeffect" submod to control how the spinning effects the scroll speed. By default is set to 1 and is used to try and keep the arrows properly aligned on the y axis.  
 
+
+**Centered**  
+Moves the strums towards the center, so a value of 1 means the notes are at the center of the screen.
+
+**CenterNotes**  
+
+
+**CenterX**  
+Moves the strums towards the center of the screen on the x axis instead of the y axis.
+
+**Drive**  
+Applies the same math responsible for how the notes scroll to the receptors, onto the receptors! Feed it the correct value and you can create a driven drop! (The effect where the receptors approach the notes instead of the notes approaching the receptors)
+
+**Drive2**
+Same as drive, but instead follows the path the notes take instead of going straight up.
+
+**Jump**
+Automatically does a driven drop which resets on every beat.
+
+**X, Y, YD, Z**  
+Moves the strums around in each axis. 
+YD is automatically multiplied by -1 for downscroll so it's useful to use over MoveY for supporting both scroll directions.
+
+**MoveX, MoveY, MoveYD, MoveZ**  
+Moves the strums around in each axis. The difference being is that this movement uses the size of the arrows so setting "MoveX" to a value of 1 means moving the note to the right a whole arrow.
+MoveYD is automatically multiplied by -1 for downscroll so it's useful to use over MoveY for supporting both scroll directions.
+
+**Snap, SnapX, SnapY, SnapZ, SnapAngle**  
+Makes the position snap to the nearest value?
+
+**SnapStrum, SnapStrumX, SnapStrumY, SnapStrumZ**  
+Same as the Snap modifier but only for the strums.
+
+
+**SpiralHolds**  
+Makes the holds face the direction of travel. Useful for when a hold is coming from the side. Will also make the hold cover face towards the hold.
+
+**LongHolds**  
+Visually extends the length of the holds.
+
+**StraightHolds**  
+Makes the holds point completely straight on the vertical axis.
+
+**Grain**  
+The value used to calculate the resolution of the holds. Higher values means lower resolution, and lower values make the holds more detailed.
+Default value is 82.
+
+**NoHoldMathShortcut**  
+Disables a small optimization with holds. You shouldn't really need this mod tbh lol
+
+**zSort**  
+Handles how Z Sorting is handled.  
+-1: no zSort  
+0: Default z sorting  
+1: Adds every sprite to one big group which is then sorted (Allows for stacked playfields to be sorted properly)  
+This mod which can only be used by player 1.  
+Note: This modifier can cause some weird sorting behavior. This should be fixed in a later update.  
+
+**3D**  
+Enables the 3D renderer for notes, allowing them to properly rotate in 3D!
+
+**Cull, CullStrum, CullNote, CullSustain**  
+Defines the culling behavior to use while in 3D mode.  
+0: No culling.  
+1: Cull Back faces.  
+2: Front face will always show.  
+-1: Cull Front faces.  
+-2: Back face will always show.  
 
 
