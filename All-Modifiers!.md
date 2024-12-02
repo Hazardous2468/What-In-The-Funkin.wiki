@@ -147,7 +147,7 @@ Use the "steps" submod to control the resolution.
 
 ### **Tornado, TornadoY, TornadoZ, TornadoScale, TornadoAngle**  
 Makes the notes approach the receptors in a tornado like fashion?
-Use the "speed" submod to control it's speed / mult / amplitude? Default value is 3.
+Use the "speed" submod to control it's speed / mult / amplitude? Default value is 3.  
 ![Tornado](https://github.com/user-attachments/assets/5334048c-fdc4-4a89-a74b-1a55fc33d1a8)
 
 
