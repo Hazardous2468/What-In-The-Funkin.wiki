@@ -35,7 +35,8 @@ The set function works like this: "set(Beat, ModPercentage, ModName, Player)".
 So, for example: 'set(6, 1, "drunk")' will set the drunk modifier to 100% at beat 6!  
 Another example will be 'set(14.5, 360, "rotatez", "1")' will set the rotatez modifier to 360 degrees at beat 14.5, ONLY for player 1 (boyfriend!).  
 From this alone, you can start experimenting with what every mod does, and maybe try combining some mods to see what funky effects you can come up with!  
-Refer to https://github.com/Hazardous2468/What-In-The-Funkin/wiki/All-Modifiers! for all the modifiers available to use!
+
+[Here is a list of all the modifiers available to use on the latest version!](https://github.com/Hazardous2468/What-In-The-Funkin/wiki/All-Modifiers!).
 
 ## But we want schmovment!
 
