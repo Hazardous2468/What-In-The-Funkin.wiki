@@ -1,18 +1,3 @@
-**Mods left to add:**
-Offset mods,
-Spiral,
-Linear,
-Circ,
-Square,
-ZigZag,
-Saw,
-Bounce + CosBounce + tanBounce,
-Bumpy + cos + tan,
-Cosecant  
-
-
-
-
 To access a submod, add "__" at the end of a mod name and then add the submod.  
 For example: "drunk__speed" will allow you to control the speed submod of the drunk modifier.
 
@@ -109,18 +94,17 @@ Set the "sine" submod to 1 to use sine instead of cosine.
 
 
 
-**TanDrunk,
-TanDrunkY,
-TanDrunkZ,
-TanDrunkAngle**  
-Same as the drunk modifier but instead uses *TAN* for it's math.
+### **TanDrunk, TanDrunkY, TanDrunkZ, TanDrunkAngle**  
+Same as the drunk modifier but instead uses tangent for it's math.
+
 
 ### **Tipsy, TipsyX, TipsyZ, TipsyAngle, TipsyScale, TipsySkewX, TipsySkewY**  
 Makes the receptors a bit tipsy (makes them move up and down)  
 ![Tipsy](https://github.com/user-attachments/assets/e39ec58f-f717-4e10-ae08-58cb8badee0c)
 
 ### **TanTipsy, TanTipsyX, TanTipsyZ, TanTipsyAngle, TanTipsyScale**  
-Same as tipsy, but uses *TAN* for it's math.
+Same as tipsy, but uses tangent for it's math.
+
 
 ### **WaveyX, WaveyY, WaveyZ, WaveyAngle, WaveyScale, WaveyScaleX, WaveyScaleY, WaveySkewX, WaveySkewY**  
 Makes the strums move like a wave. Similar to drunk but doesn't apply to the notes.  
@@ -131,7 +115,7 @@ Use the "time_add" submod to add to the internal timer. Useful for slowing or sp
 
 
 ### **TanWaveyX, TanWaveyY, TanWaveyZ, TanWaveyAngle, TanWaveyScale, TanWaveySkewX, TanWaveySkewY**  
-Same as the Wavey modifiers but uses Tan instead.
+Same as the Wavey modifiers but uses tangent instead.
 
 
 ### **Beat, BeatY, BeatZ, BeatAngle, BeatAngleX, BeatAngleY, BeatScale, BeatScaleX, BeatScaleY, BeatSpeed, BeatSkewX, BeatSkewY**  
@@ -140,10 +124,46 @@ Use the "speed" submod to control how fast the notes will shuffle (1 is every be
 Use the "mult" submod to control the amplitude of the effect?
 Use the "offset" submod to control the timing offset, based in beats. For example, if you want the effect to occur every 2nd beat, you can use the speed submod at a value of 0.5 (every 2 beats), and then add an offset of 1 (every 2nd beat).
 
+
+### **Bumpy, BumpyX, BumpyY, BumpyAngle, BumpyAngleX, BumpyAngleY, BumpyScale, BumpySkewX, BumpySkewY, BumpySpeed**   
+A modifier that makes the notes take a more bumpy path towards the receptors. Basically a sine-wave motion.  
+Use the "mult" submod to make the effect faster?  
+
+### **CosBumpy, CosBumpyX, CosBumpyY, CosBumpyAngle, CosBumpyAngleX, CosBumpyAngleY, CosBumpyScale, CosBumpySkewX, CosBumpySkewY**  
+Same as the Bumpy modifier but uses cosine instead of sine. Will also move the receptors.  
+
+### **TanBumpy, TanBumpyX, TanBumpyY, TanBumpyAngle, TanBumpyScale, TanBumpySkewX, TanBumpySkewY**  
+Same as the Bumpy modifier but uses tangent instead of sine.  
+
+### **BounceX, BounceY, BounceZ, BounceAngle, BounceScale, BounceSkewX, BounceSkewY, BounceSpeed**  
+Similar to the Bumpy modifier but instead the notes bounce. Basically a sine-wave motion but only positive values / cut in half (so it creates a bouncing effect).  
+Use the "mult" submod to make the effect faster?  
+
+### **TanBounceX, TanBounceY, TanBounceZ, TanBounceAngle, TanBounceScale, TanBounceSkewX, TanBounceSkewY**  
+Same as the Bounce modifier but uses tangent instead of sine.
+
+### **ZigZag, ZigZagY, ZizZagZ, ZizZagAngle, ZizZagAngleX, ZizZagAngleY, ZizZagScale, ZizZagScaleX, ZizZagScaleY, ZizZagSkewX, ZizZagSkewY, ZizZagSpeed**   
+Makes the notes zigzag towards the receptors.  
+Use the "mult" submod to control the amplitude / speed?  
+
+### **Saw, SawY, SawZ, SawAngle, SawScale, SawScaleX, SawScaleY, SawSkewX, SawSkewY, SawSpeed**  
+Silly mod which makes the notes move towards the receptors in a sawtooth-wave motion.  
+Use the "mult" submod to control the amplitude / speed?
+
+### **Square, SquareY, SquareZ, SqaureAngle, SquareScale, SquareSkewX, SquareSkewY, SqaureSpeed**  
+Silly mod which makes the notes move towards the receptors in a square-wave motion.  
+Use the "mult" submod to control the amplitude / speed?  
+Use the "xoffset" and "yoffset" submod to control the wave offsets.  
+
 ### **Digital, DigitalY, DigitalZ, DigitalAngle, DigitalScale, DigitalSkewX, DigitalSkewY, DigitalSpeed**  
 Same as the bumpy modifier but with less resolution?  
-Use the "mult" submod to control the amplitude.  
+Use the "mult" submod to control the amplitude / speed?  
 Use the "steps" submod to control the resolution.  
+
+### **SpiralX, SpiralY, SpiralZ, SpiralAngle, SpiralScale, SpiralSpeed**  
+Makes the notes spiral towards the receptors, kind of.  
+Use the "mult" submod for errr, something.  
+Set the "cos" submod to 1 to make it use cosine instead of sine. NOTE: THIS WILL EVENTUALLY BE MADE INTO IT'S OWN MODIFIER. THE SUBMOD WILL REMAIN FOR LEGACY SUPPORT.
 
 ### **Tornado, TornadoY, TornadoZ, TornadoScale, TornadoAngle**  
 Makes the notes approach the receptors in a tornado like fashion?
@@ -152,11 +172,17 @@ Use the "speed" submod to control it's speed / mult / amplitude? Default value i
 
 
 ### **TanTornado, TanTornadoY, TanTornadoZ, TanTornadoScale, TanTornadoAngle**  
-Same as the regular Tornado modifier but uses TAN instead.
+Same as the regular Tornado modifier but uses tangent instead.
+
+### **LinearX, LinearY, LinearZ, LinearAngle, LinearScale, LinearScaleX, LinearScaleY, LinearSkewX, LinearSkewY, LinearSpeed**  
+Uses the note's current distance from the receptors for it's math.   
+LinearY set to 1 is a useful way of removing the default scroll of the notes for example.   
+
+### **CircX, CircY, CircZ, CircAngle, CircAngleX, CircAngleY, CircScale, CircScaleX, CircScaleY, CircSkewX, CircScaleY, CircSpeed**
+Similar to the linear mod but adds a bit of multiplication onto the math, curving it.
 
 ### **Attenuate**  
 ![Attenuate](https://github.com/user-attachments/assets/9cc531c1-b359-4eec-b589-b05c4b4dad6a)
-
 
 
 ### **Tiny, TinyX, TinyY, TinyZ**  
@@ -369,6 +395,10 @@ When enabled, will show lane specific modifiers.
 ### **DebugShowAll**  
 When enabled, show EVERYTHING!
 
+### **NoteOffsetX, NoteOffsetY, NoteOffsetZ, HoldOffsetX, HoldOffsetY, HoldOffsetZ, StrumOffsetX, StrumOffsetY, StrumOffsetZ, ArrowpathOffsetX, ArrowpathOffsetY, ArrowpathOffsetZ**  
+Useful for patching small visual bugs.  
+Moves the target in pixels.
+
 ### **OldStealthHolds**  
 Use this modifier to swap to the old way holds were handled with stealth mods (appearing all as one!)
 
@@ -381,5 +411,9 @@ Very useful for optimization!
 
 ### **Old3DHolds**  
 Use the old way holds handled 3D render mode... where they didn't and just used the scale trick to fake it instead.
+
+### **CosecantX, CosecantY, CosecantZ, CosecantAngle, CosecantScale, CosecantScaleX, CosecantScaleY**  
+It's TanDrunk but alternates from side to side!  
+NOTE: THIS MOD MAY GET REPLACED IN THE FUTURE! (which is why it's not with the other modifiers near the top)
 
 ### **InvertModValues**
