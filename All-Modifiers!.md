@@ -28,6 +28,8 @@ Makes the notes fade out in a similar way to NotITG (with stealth glow)!
 Does not affect the strums.  
 Use the "noglow" submod to disable the stealth glow effect.  
 Use the "stealthpastreceptors" submod to make this modifier still work past the receptors.  
+![Stealth](https://github.com/user-attachments/assets/e1553a1d-2219-46db-b87a-79f6df3f65cb)
+
 
 ### **HoldStealth**  
 Stealth only applied to the holds
@@ -69,6 +71,7 @@ Use the "size" submod to define how quickly the notes fade in and out. Default v
 Use the "end" submod to define when the effect ends (when the notes fade back in). Default value is 125.  
 Use the "offset" submod to offset the entire effect, pushing it to happen earlier or later.  
 Use the "stealthpastreceptors" submod to make this modifier still work past the receptors.  
+![Vanish](https://github.com/user-attachments/assets/afd98d57-a2b9-498a-8c58-267c77583bf0)
 
 
 ### **Blink**  
@@ -95,7 +98,9 @@ Set the "sine" submod to 1 to use sine instead of cosine.
 
 
 ### **TanDrunk, TanDrunkY, TanDrunkZ, TanDrunkAngle**  
-Same as the drunk modifier but instead uses tangent for it's math.
+Same as the drunk modifier but instead uses tangent for it's math.  
+![TanDrunkX](https://github.com/user-attachments/assets/154cacf6-54de-41e7-8d1f-3f96f46e77b3)
+
 
 
 ### **Tipsy, TipsyX, TipsyZ, TipsyAngle, TipsyScale, TipsySkewX, TipsySkewY**  
@@ -103,7 +108,9 @@ Makes the receptors a bit tipsy (makes them move up and down)
 ![Tipsy](https://github.com/user-attachments/assets/e39ec58f-f717-4e10-ae08-58cb8badee0c)
 
 ### **TanTipsy, TanTipsyX, TanTipsyZ, TanTipsyAngle, TanTipsyScale**  
-Same as tipsy, but uses tangent for it's math.
+Same as tipsy, but uses tangent for it's math.  
+![TanTipsy](https://github.com/user-attachments/assets/93b799e0-d162-4b63-a9d0-45e8e726f857)
+
 
 
 ### **WaveyX, WaveyY, WaveyZ, WaveyAngle, WaveyScale, WaveyScaleX, WaveyScaleY, WaveySkewX, WaveySkewY**  
@@ -120,14 +127,20 @@ Same as the Wavey modifiers but uses tangent instead.
 
 ### **Beat, BeatY, BeatZ, BeatAngle, BeatAngleX, BeatAngleY, BeatScale, BeatScaleX, BeatScaleY, BeatSpeed, BeatSkewX, BeatSkewY**  
 The notes shuffle on every beat!  
-Use the "speed" submod to control how fast the notes will shuffle (1 is every beat (default), 2 is every half beat, 0.5 is every 2 beats, etc)
-Use the "mult" submod to control the amplitude of the effect?
-Use the "offset" submod to control the timing offset, based in beats. For example, if you want the effect to occur every 2nd beat, you can use the speed submod at a value of 0.5 (every 2 beats), and then add an offset of 1 (every 2nd beat).
+Use the "speed" submod to control how fast the notes will shuffle (1 is every beat (default), 2 is every half beat, 0.5 is every 2 beats, etc) Default value is 1.  
+Use the "mult" submod to control the amplitude of the effect? Default value is 1.  
+Use the "offset" submod to control the timing offset, based in beats. For example, if you want the effect to occur every 2nd beat, you can use the speed submod at a value of 0.5 (every 2 beats), and then add an offset of 1 (every 2nd beat). Default value is 0.  
+Set "alternate" submod to 0 to prevent it alternating from side to side on every beat (so it only bounces in one direction).  
+![Beat](https://github.com/user-attachments/assets/f35054ff-8a17-44ad-b54f-d24d0475e4ce)
+
 
 
 ### **Bumpy, BumpyX, BumpyY, BumpyAngle, BumpyAngleX, BumpyAngleY, BumpyScale, BumpySkewX, BumpySkewY, BumpySpeed**   
 A modifier that makes the notes take a more bumpy path towards the receptors. Basically a sine-wave motion.  
 Use the "mult" submod to make the effect faster?  
+![Bumpy](https://github.com/user-attachments/assets/0627a603-6d21-4a4a-add9-7bace4e2f226)
+
+
 
 ### **CosBumpy, CosBumpyX, CosBumpyY, CosBumpyAngle, CosBumpyAngleX, CosBumpyAngleY, CosBumpyScale, CosBumpySkewX, CosBumpySkewY**  
 Same as the Bumpy modifier but uses cosine instead of sine. Will also move the receptors.  
@@ -138,6 +151,8 @@ Same as the Bumpy modifier but uses tangent instead of sine.
 ### **BounceX, BounceY, BounceZ, BounceAngle, BounceScale, BounceSkewX, BounceSkewY, BounceSpeed**  
 Similar to the Bumpy modifier but instead the notes bounce. Basically a sine-wave motion but only positive values / cut in half (so it creates a bouncing effect).  
 Use the "mult" submod to make the effect faster?  
+![BounceX](https://github.com/user-attachments/assets/4c3ef7fc-4afb-4333-8a96-14bbd2bb27b1)
+
 
 ### **TanBounceX, TanBounceY, TanBounceZ, TanBounceAngle, TanBounceScale, TanBounceSkewX, TanBounceSkewY**  
 Same as the Bounce modifier but uses tangent instead of sine.
@@ -176,10 +191,15 @@ Same as the regular Tornado modifier but uses tangent instead.
 
 ### **LinearX, LinearY, LinearZ, LinearAngle, LinearScale, LinearScaleX, LinearScaleY, LinearSkewX, LinearSkewY, LinearSpeed**  
 Uses the note's current distance from the receptors for it's math.   
-LinearY set to 1 is a useful way of removing the default scroll of the notes for example.   
+LinearY set to 1 is a useful way of removing the default scroll of the notes for example.     
+![LinearXZ](https://github.com/user-attachments/assets/b71649a1-a4f3-4d49-bd9f-ab0dd4801c3d)
+
 
 ### **CircX, CircY, CircZ, CircAngle, CircAngleX, CircAngleY, CircScale, CircScaleX, CircScaleY, CircSkewX, CircScaleY, CircSpeed**
-Similar to the linear mod but adds a bit of multiplication onto the math, curving it.
+Similar to the linear mod but adds a bit of multiplication onto the math, curving it.   
+![CircXZ](https://github.com/user-attachments/assets/1c4c86be-7c34-4dfe-97a9-a44e1b32008c)
+
+
 
 ### **Attenuate**  
 ![Attenuate](https://github.com/user-attachments/assets/9cc531c1-b359-4eec-b589-b05c4b4dad6a)
@@ -237,7 +257,9 @@ Same as the Rotate modifiers, but without rotating the incoming direction of the
 Same as the Rotate modifiers, but without rotating the strums (only rotates the incoming direction of the notes). Can look kinda funky.
 
 ### **Orient**  
-The arrows will face towards the direction of travel!
+The arrows will face towards the direction of travel!  
+![orient](https://github.com/user-attachments/assets/75f38d87-9ca5-4791-8711-96054f242ed7)
+
 
 ### **Reverse**  
 Changes the scroll direction of the notes!  
@@ -299,10 +321,12 @@ Makes the position snap to the nearest value?
 Same as the Snap modifier but only for the strums.
 
 ### **Brake**  
-The notes slow down as they approach the receptors.
+The notes slow down as they approach the receptors.  
+![Brake](https://github.com/user-attachments/assets/5a58bec3-edab-405f-aae5-4f2f3741af91)
 
 ### **Boost**  
-The notes speed up as they approach the receptors.
+The notes speed up as they approach the receptors.  
+![Boost](https://github.com/user-attachments/assets/e90e438a-ad24-4ee5-8de9-8383b22b9c1e)
 
 ### **Wave**  
 The notes slow down and speed up as they approach the receptors?
