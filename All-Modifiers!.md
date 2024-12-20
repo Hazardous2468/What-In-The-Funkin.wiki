@@ -11,6 +11,8 @@ In the event of wanting to modify a submod of a lane specific modifier, you will
 ### **SpeedMod**  
 
 A multiplier on the song's scroll speed. Defaults to 1.0.  
+![SpeedMod](https://github.com/user-attachments/assets/ce41ffab-1f5e-4eae-90b3-facfaf7ec99b)
+
   
   
 ### **DrawDistance**  
@@ -160,25 +162,44 @@ Same as the Bounce modifier but uses tangent instead of sine.
 ### **ZigZag, ZigZagY, ZizZagZ, ZizZagAngle, ZizZagAngleX, ZizZagAngleY, ZizZagScale, ZizZagScaleX, ZizZagScaleY, ZizZagSkewX, ZizZagSkewY, ZizZagSpeed**   
 Makes the notes zigzag towards the receptors.  
 Use the "mult" submod to control the amplitude / speed?  
+Note that there is a bug where the math because inverted past the receptors. This will eventually be fixed.   
+![ZigZag](https://github.com/user-attachments/assets/06db15ea-484b-4264-9ff4-00f9473d6158)
+
 
 ### **Saw, SawY, SawZ, SawAngle, SawScale, SawScaleX, SawScaleY, SawSkewX, SawSkewY, SawSpeed**  
 Silly mod which makes the notes move towards the receptors in a sawtooth-wave motion.  
-Use the "mult" submod to control the amplitude / speed?
+Use the "mult" submod to control the amplitude / speed?   
+Note that there is a bug where the math because inverted past the receptors. This will eventually be fixed.   
+![SawX](https://github.com/user-attachments/assets/d1ef9349-034a-4dd6-9f5b-9a5ed3dee9ef)
+
 
 ### **Square, SquareY, SquareZ, SqaureAngle, SquareScale, SquareSkewX, SquareSkewY, SqaureSpeed**  
 Silly mod which makes the notes move towards the receptors in a square-wave motion.  
 Use the "mult" submod to control the amplitude / speed?  
 Use the "xoffset" and "yoffset" submod to control the wave offsets.  
+![Square](https://github.com/user-attachments/assets/e20d5552-d67f-427c-9a56-1e7b0bd93bcf)
+
 
 ### **Digital, DigitalY, DigitalZ, DigitalAngle, DigitalScale, DigitalSkewX, DigitalSkewY, DigitalSpeed**  
 Same as the bumpy modifier but with less resolution?  
 Use the "mult" submod to control the amplitude / speed?  
 Use the "steps" submod to control the resolution.  
+![DigitalX](https://github.com/user-attachments/assets/19f6ce23-5568-4e1e-988d-d2209a6e1995)
+
 
 ### **SpiralX, SpiralY, SpiralZ, SpiralAngle, SpiralScale, SpiralSpeed**  
 Makes the notes spiral towards the receptors, kind of.  
 Use the "mult" submod for errr, something.  
-Set the "cos" submod to 1 to make it use cosine instead of sine. NOTE: THIS WILL EVENTUALLY BE MADE INTO IT'S OWN MODIFIER. THE SUBMOD WILL REMAIN FOR LEGACY SUPPORT.
+Set the "cos" submod to 1 to make it use cosine instead of sine. This submod exists for legacy support.
+![SpiralX](https://github.com/user-attachments/assets/8e37a31e-2e96-46e0-866b-1a866f8c2a8a)
+
+
+### **SpiralCosX, SpiralCosY, SpiralCosZ, SpiralCosAngle, SpiralCosScale, SpiralCosSpeed**  
+**ONLY FOR V0.8.0a**  
+Same as the Spiral Mod but uses Cosine instead of sine. Very useful to use alongside the regular sine variant to create a true spiral!
+Use the "mult" submod for errr, something.  
+
+
 
 ### **Tornado, TornadoY, TornadoZ, TornadoScale, TornadoAngle**  
 Makes the notes approach the receptors in a tornado like fashion?
@@ -204,6 +225,12 @@ Similar to the linear mod but adds a bit of multiplication onto the math, curvin
 ### **Attenuate**  
 ![Attenuate](https://github.com/user-attachments/assets/9cc531c1-b359-4eec-b589-b05c4b4dad6a)
 
+### **HourGlass, HourGlassY, HourGlassZ, HourGlassAngleX, HourGlassAngleY, HourGlassAngleZ, HourGlassSkewX, HourGlassSkewY, HourGlassScale, HourGlassScaleX, HourGlassScaleY**  
+**ONLY FOR V0.8.0a**  
+A modifier which acts as a sort of hybrid between sudden and flip. The arrows start flipped before correcting themselves right before the strums.
+![HourGlassX](https://github.com/user-attachments/assets/813c0dfe-de59-4224-966e-b52cb8e03f05)
+
+
 
 ### **Tiny, TinyX, TinyY, TinyZ**  
 Makes the notes smaller. Value of 1 will *always* try to make the notes at 0 scale.  
@@ -223,15 +250,25 @@ Makes the notes skew!
 
 ### **Dizzy, Dizzy2**  
 Makes the arrows spin on the z axis as they approach the receptors.  
+![Dizzy](https://github.com/user-attachments/assets/59e3f6f1-ef06-4416-89a2-6e8b10bc82e7)
+
 
 ### **Roll, Roll2**  
 Makes the arrows spin on the x axis as they approach the receptors.  
+Best used with 3D mod for accurate rotations.   
+![Roll](https://github.com/user-attachments/assets/34b17624-62ac-45a3-aebe-f690c688133e)
+
 
 ### **Twirl, Twirl2**  
 Makes the arrows spin on the y axis as they approach the receptors.  
+Best used with 3D mod for accurate rotations.  
+![Twirl](https://github.com/user-attachments/assets/55d52e6e-5cd9-41b0-93eb-aef7b4910bec)
+
 
 ### **Confusion**  
 Makes the strums spin!  
+![Confusion](https://github.com/user-attachments/assets/dc36e89d-5ac2-4178-8a5a-cdd9e880ae9e)
+
 
 ### **ConfusionXOffset, ConfusionYOffset, ConfusionZOffset**  
 Rotates the strums by this modifiers value.  
@@ -289,7 +326,9 @@ Use the "speedeffect" submod to control how the spinning effects the scroll spee
 
 
 ### **Centered**  
-Moves the strums towards the center, so a value of 1 means the notes are at the center of the screen.
+Moves the strums towards the center, so a value of 1 means the notes are at the center of the screen.  
+![Centered](https://github.com/user-attachments/assets/f1448e37-44d4-47d1-b4c6-8a21d845464b)
+
 
 ### **CenterNotes**  
 
@@ -304,7 +343,9 @@ Applies the same math responsible for how the notes scroll to the receptors, ont
 Same as drive, but instead follows the path the notes take instead of going straight up.
 
 ### **Jump**
-Automatically does a driven drop which resets on every beat.
+Automatically does a driven drop which resets on every beat.  
+![Jump](https://github.com/user-attachments/assets/5c7234c3-51d8-484a-a6e4-e7b0047acc79)
+
 
 ### **X, Y, YD, Z**  
 Moves the strums around in each axis. 
@@ -326,6 +367,7 @@ The notes slow down as they approach the receptors.
 
 ### **Boost**  
 The notes speed up as they approach the receptors.  
+(Note that the math may be adjusted at some point in the future to work without having to slow the speed right down)
 ![Boost](https://github.com/user-attachments/assets/e90e438a-ad24-4ee5-8de9-8383b22b9c1e)
 
 ### **Wave**  
