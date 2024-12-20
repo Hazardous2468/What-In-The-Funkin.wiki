@@ -227,7 +227,7 @@ Similar to the linear mod but adds a bit of multiplication onto the math, curvin
 
 ### **HourGlass, HourGlassY, HourGlassZ, HourGlassAngleX, HourGlassAngleY, HourGlassAngleZ, HourGlassSkewX, HourGlassSkewY, HourGlassScale, HourGlassScaleX, HourGlassScaleY**  
 **ONLY FOR V0.8.0a**  
-A modifier which acts as a sort of hybrid between sudden and flip. The arrows start flipped before correcting themselves right before the strums.
+A modifier which acts as a sort of hybrid between sudden and flip. The arrows start flipped before correcting themselves right before the strums.  
 ![HourGlassX](https://github.com/user-attachments/assets/813c0dfe-de59-4224-966e-b52cb8e03f05)
 
 
