@@ -55,6 +55,14 @@ Note that OutIn eases aren't properly tested.
 
 ### **CubeOutIn**
 
+### **QuartInOut**
+
+### **QuartIn**
+
+### **QuartOut**
+
+### **QuartOutIn**
+
 ### **QuintInOut**
 
 ### **QuintIn**
