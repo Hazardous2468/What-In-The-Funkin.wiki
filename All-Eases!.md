@@ -1,6 +1,7 @@
 ## Every Ease available (WIP)  
 
-Note that OutIn eases aren't properly tested.
+Note that OutIn eases aren't properly tested.  
+Shoutouts to: https://xerool.github.io/mirin-template/docs/eases.html
 
 ### **Instant**
 
