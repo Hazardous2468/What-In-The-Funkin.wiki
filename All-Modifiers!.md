@@ -269,11 +269,18 @@ Best used with 3D mod for accurate rotations.
 Makes the strums spin!  
 ![Confusion](https://github.com/user-attachments/assets/dc36e89d-5ac2-4178-8a5a-cdd9e880ae9e)
 
+### **AngleX, AngleY, AngleZ**  
+Rotates the strums by this modifiers value.  
+Mod value is in degrees, so AngleZ set to 180 will rotate the arrows 180 degrees (upside down).  
+To have proper rotation on the Y and X axis, use the 3D modifier.
+Note that in versions before v0.8.0a, this modifier didn't exist, and confusion offset mods where in degrees instead.
+
+### **NotesAngleX, NotesAngleY, NotesAngleZ**  
+Same as the the regular Angle mods, but instead is only applied to the notes. Useful for making the strums spin without screwing up arrow direction.  
+
 
 ### **ConfusionXOffset, ConfusionYOffset, ConfusionZOffset**  
-Rotates the strums by this modifiers value.  
-Mod value is in degrees, so ConfusionZOffset at 180 will rotate the arrows 180 degrees (upside down).  
-To have proper rotation on the Y and X axis, use the 3D modifier.
+Does the same thing as the angle mod above but is in radians instead of degrees! 
 
 ### **NotesConfusionXOffset, NotesConfusionYOffset, NotesConfusionZOffset**  
 Same as the ConfusionOffset mods, but instead is only applied to the notes. Useful for making the strums spin without screwing up arrow direction.  
