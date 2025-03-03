@@ -195,7 +195,6 @@ Set the "cos" submod to 1 to make it use cosine instead of sine. This submod exi
 
 
 ### **SpiralCosX, SpiralCosY, SpiralCosZ, SpiralCosAngle, SpiralCosScale, SpiralCosSpeed**  
-**ONLY FOR V0.8.0a**  
 Same as the Spiral Mod but uses Cosine instead of sine. Very useful to use alongside the regular sine variant to create a true spiral!
 Use the "mult" submod for errr, something.  
 
@@ -221,15 +220,15 @@ Similar to the linear mod but adds a bit of multiplication onto the math, curvin
 ![CircXZ](https://github.com/user-attachments/assets/1c4c86be-7c34-4dfe-97a9-a44e1b32008c)
 
 
-
 ### **Attenuate**  
 ![Attenuate](https://github.com/user-attachments/assets/9cc531c1-b359-4eec-b589-b05c4b4dad6a)
 
 ### **HourGlass, HourGlassY, HourGlassZ, HourGlassAngleX, HourGlassAngleY, HourGlassAngleZ, HourGlassSkewX, HourGlassSkewY, HourGlassScale, HourGlassScaleX, HourGlassScaleY**  
-**ONLY FOR V0.8.0a**  
 A modifier which acts as a sort of hybrid between sudden and flip. The arrows start flipped before correcting themselves right before the strums.  
 ![HourGlassX](https://github.com/user-attachments/assets/813c0dfe-de59-4224-966e-b52cb8e03f05)
 
+### **Scale, ScaleX, ScaleY, ScaleZ, ScaleStrum, ScaleStrumX, ScaleStrumY, ScaleNote, ScaleNoteX, ScaleNoteY, ScaleHold**  
+Controls the scale of the notes! Bigger value means bigger notes!   
 
 
 ### **Tiny, TinyX, TinyY, TinyZ**  
@@ -245,8 +244,16 @@ Same as tiny modifier but for the notes only.
 ### **TinyHold**  
 Same as tiny modifier but for the holds only.
 
+### **SkewX, SkewY** 
+Skews the entire playfield!  
+Note that 3D mode is required for it to be accurate.  
+![skew playfield](https://github.com/user-attachments/assets/4cb9a764-6307-4aec-9768-d7320fb472a6)
+
+
 ### **NoteSkewX, NoteSkewY, StrumSkewX, StrumSkewY**  
-Makes the notes skew!
+Makes the notes skew!  
+![skew notes](https://github.com/user-attachments/assets/04b03272-5361-4423-8e53-6c910d5e0c9a)
+
 
 ### **Dizzy, Dizzy2**  
 Makes the arrows spin on the z axis as they approach the receptors.  
@@ -304,6 +311,11 @@ Same as the Rotate modifiers, but without rotating the strums (only rotates the 
 The arrows will face towards the direction of travel!  
 ![orient](https://github.com/user-attachments/assets/75f38d87-9ca5-4791-8711-96054f242ed7)
 
+### **Orient2**  
+Same as Orient but instead notes will sample the mod math for their future position as opposed to relying on where they previously were.  
+In other words, does same thing but isn't affected by move mods anymore (more like orient from NotITG).
+
+
 
 ### **Reverse**  
 Changes the scroll direction of the notes!  
@@ -356,7 +368,8 @@ Automatically does a driven drop which resets on every beat.
 
 ### **X, Y, YD, Z**  
 Moves the strums around in each axis. 
-YD is automatically multiplied by -1 for downscroll so it's useful to use over MoveY for supporting both scroll directions.
+YD is automatically multiplied by -1 for downscroll so it's useful to use over MoveY for supporting both scroll directions.  
+Note that these modifiers are applied after rotation mods. 
 
 ### **MoveX, MoveY, MoveYD, MoveZ**  
 Moves the strums around in each axis. The difference being is that this movement uses the size of the arrows so setting "MoveX" to a value of 1 means moving the note to the right a whole arrow.
@@ -382,7 +395,10 @@ The notes slow down and speed up as they approach the receptors?
 May be tweaked in the future to be more accurate to NotITG.
 
 ### **SpiralHolds**  
-Makes the holds face the direction of travel. Useful for when a hold is coming from the side. Will also make the hold cover face towards the hold.
+Makes the holds face the direction of travel. Useful for when a hold is coming from the side. Will also make the hold cover face towards the hold.  
+![SpiralHolds](https://github.com/user-attachments/assets/98f6e924-38cf-4f14-9409-1df4dd408a8d)
+
+
 
 ### **LongHolds**  
 Visually extends the length of the holds.
@@ -392,7 +408,9 @@ Makes the holds point completely straight on the vertical axis.
 
 ### **Grain**  
 The value used to calculate the resolution of the holds. Higher values means lower resolution, and lower values make the holds more detailed.
-Default value is 82.
+Default value is 82.  
+![Hold Grain](https://github.com/user-attachments/assets/41f7d23a-a835-41c2-81d4-2a68065a28d6)
+
 
 ### **zSort**  
 Handles how Z Sorting is handled.  
@@ -433,6 +451,9 @@ Values are between 0-1, like stealth glow coloring.
 
 ### **ArrowPathGrain**  
 Same as the grain modifier but for the arrowpath. Default is 90.
+
+### **SpiralPaths**  
+Same as the SpiralHolds modifier but for the arrowpath.
 
 ### **ArrowPathStraightHolds**  
 Same as the StraightHolds modifier but for the arrowpath.
