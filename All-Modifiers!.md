@@ -328,7 +328,7 @@ So Upscroll becomes downscroll, and vice versa!
 ![Invert](https://github.com/user-attachments/assets/73499fcb-5594-434d-ab22-bfac3f1697da)
 
 ### **Flip**  
-[Left Down Up Right] will become [Down Left Right Up]  
+[Left Down Up Right] will become [Right Up Down Left]  
 ![Flip](https://github.com/user-attachments/assets/1c184519-565c-488a-9a70-df9405b9599b)
 
 ### **VideoGames**  
