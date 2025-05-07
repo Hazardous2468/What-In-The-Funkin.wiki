@@ -24,6 +24,27 @@ Shoutouts to: https://xerool.github.io/mirin-template/docs/eases.html
 
 ### **Inverse**
 
+### **SmoothStepIn**  
+
+### **SmoothStepOut**  
+
+### **SmoothStepInOut**  
+
+### **SmoothStepOutIn**  
+
+### **SmootherStepIn**  
+
+### **SmootherStepOut**  
+
+### **SmootherStepInOut**  
+
+### **SmootherStepOutIn**  
+
+### **SineIn**  
+
+### **SineOut**  
+
+### **SineOutIn**  
 
 ### **SineInOut**  
 
@@ -33,14 +54,6 @@ Shoutouts to: https://xerool.github.io/mirin-template/docs/eases.html
 
 ### **SineOutIn**  
 
-### **QuadInOut**  
-
-### **QuadIn** 
-
-### **QuadOut**   
-
-### **QuadOutIn**  
-
 ### **CircInOut**  
 
 ### **CircIn**  
@@ -48,6 +61,14 @@ Shoutouts to: https://xerool.github.io/mirin-template/docs/eases.html
 ### **CircOut**  
 
 ### **CircOutIn**  
+
+### **QuadInOut**  
+
+### **QuadIn** 
+
+### **QuadOut**   
+
+### **QuadOutIn**  
 
 ### **CubeInOut**
 
