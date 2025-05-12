@@ -155,6 +155,8 @@ Similar to the Bumpy modifier but instead the notes bounce. Basically a sine-wav
 Use the "mult" submod to make the effect faster?  
 ![BounceX](https://github.com/user-attachments/assets/4c3ef7fc-4afb-4333-8a96-14bbd2bb27b1)
 
+### **CosBounceX, CosBounceY, CosBounceZ, CosBounceAngle, CosBounceScale, CosBounceSkewX, CosBounceSkewY**  
+Same as the Bounce modifier but uses tangent instead of sine.
 
 ### **TanBounceX, TanBounceY, TanBounceZ, TanBounceAngle, TanBounceScale, TanBounceSkewX, TanBounceSkewY**  
 Same as the Bounce modifier but uses tangent instead of sine.
@@ -220,7 +222,7 @@ Similar to the linear mod but adds a bit of multiplication onto the math, curvin
 ![CircXZ](https://github.com/user-attachments/assets/1c4c86be-7c34-4dfe-97a9-a44e1b32008c)
 
 
-### **Attenuate**  
+### **Attenuate, AttenuateY, AttenuateZ, AttenuateAngle, AttenuateSkewX, AttenuateSkewY**  
 ![Attenuate](https://github.com/user-attachments/assets/9cc531c1-b359-4eec-b589-b05c4b4dad6a)
 
 ### **HourGlass, HourGlassY, HourGlassZ, HourGlassAngleX, HourGlassAngleY, HourGlassAngleZ, HourGlassSkewX, HourGlassSkewY, HourGlassScale, HourGlassScaleX, HourGlassScaleY**  
@@ -399,7 +401,6 @@ Makes the holds face the direction of travel. Useful for when a hold is coming f
 ![SpiralHolds](https://github.com/user-attachments/assets/98f6e924-38cf-4f14-9409-1df4dd408a8d)
 
 
-
 ### **LongHolds**  
 Visually extends the length of the holds.
 
@@ -423,7 +424,7 @@ Note: This modifier can cause some weird sorting behavior. This should be fixed 
 ### **3D**  
 Enables the 3D renderer for notes, allowing them to properly rotate in 3D!
 
-### **Cull, CullStrum, CullNote, CullSustain**  
+### **Cull, CullStrum, CullNote, CullSustain, cullpath**  
 Defines the culling behavior to use while in 3D mode.  
 0: No culling.  
 1: Cull Back faces.  
@@ -494,14 +495,15 @@ Useful for patching small visual bugs.
 Moves the target in pixels.
 
 ### **OldStealthHolds**  
-Use this modifier to swap to the old way holds were handled with stealth mods (appearing all as one!)
-
-### **NoHoldMathShortcut**  
-Disables a small optimization with holds. You shouldn't really need this mod tbh lol
+Use this modifier to swap to the old way holds were handled with stealth mods (appearing all as one!)  
 
 ### **MathCutOff**
 When the arrow's distance is greater then this number, it will not calculate any modifier math.  
-Very useful for optimization!
+Very useful for optimization, especially with very long holds!  
+By default, is set to 0 (meaning this optimization is disabled)  
+
+### **NoHoldMathShortcut**  
+Disables a small optimization with holds. You shouldn't really need this mod tbh lol  
 
 ### **Old3DHolds**  
 Use the old way holds handled 3D render mode... where they didn't and just used the scale trick to fake it instead.
