@@ -164,15 +164,16 @@ Same as the Bounce modifier but uses tangent instead of sine.
 ### **ZigZag, ZigZagY, ZizZagZ, ZizZagAngle, ZizZagAngleX, ZizZagAngleY, ZizZagScale, ZizZagScaleX, ZizZagScaleY, ZizZagSkewX, ZizZagSkewY, ZizZagSpeed**   
 Makes the notes zigzag towards the receptors.  
 Use the "mult" submod to control the amplitude / speed?  
-Note that there is a bug where the math because inverted past the receptors. This will eventually be fixed.   
-![ZigZag](https://github.com/user-attachments/assets/06db15ea-484b-4264-9ff4-00f9473d6158)
+![ZigZag_fixed](https://github.com/user-attachments/assets/e714cba3-34ea-49b6-8428-b3e0050b454c)
+
 
 
 ### **Saw, SawY, SawZ, SawAngle, SawScale, SawScaleX, SawScaleY, SawSkewX, SawSkewY, SawSpeed**  
 Silly mod which makes the notes move towards the receptors in a sawtooth-wave motion.  
 Use the "mult" submod to control the amplitude / speed?   
 Note that there is a bug where the math because inverted past the receptors. This will eventually be fixed.   
-![SawX](https://github.com/user-attachments/assets/d1ef9349-034a-4dd6-9f5b-9a5ed3dee9ef)
+![SawX_fixed](https://github.com/user-attachments/assets/e62c30aa-83f9-46d6-b042-a8bffc37f1cd)
+
 
 
 ### **Square, SquareY, SquareZ, SqaureAngle, SquareScale, SquareSkewX, SquareSkewY, SqaureSpeed**  
