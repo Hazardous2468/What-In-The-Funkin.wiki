@@ -1,7 +1,7 @@
 # Every Ease available (WIP)  
 
 Note: You can move the "inOut" to the front instead of at the end and it should still work. For example, "inOutSine" will work like "sineInOut".   
-Warning: OutIn eases aren't properly tested. (This is fixed in v0.9!)   
+OutIn eases have incorrect math on versions below v0.9.0a!  
 Shoutouts to: https://xerool.github.io/mirin-template/docs/eases.html  
 
 ### **Instant**
