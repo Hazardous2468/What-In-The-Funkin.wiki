@@ -27,7 +27,7 @@ So a value of "1" will make the note completely invisible, with 0 being complete
 
 ### **Stealth**  
 Makes the notes fade out in a similar way to NotITG (with stealth glow)!  
-Does not affect the strums.  
+Does not affect the strums. A value of 0.5 (50%) will make the notes pure white.  
 Use the "noglow" submod to disable the stealth glow effect.  
 Use the "stealthpastreceptors" submod to make this modifier still work past the receptors.  
 ![Stealth](https://github.com/user-attachments/assets/e1553a1d-2219-46db-b87a-79f6df3f65cb)
