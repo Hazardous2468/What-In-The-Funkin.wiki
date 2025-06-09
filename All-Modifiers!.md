@@ -238,6 +238,11 @@ Controls the scale of the notes! Bigger value means bigger notes!
 Makes the notes smaller. Value of 1 will *always* try to make the notes at 0 scale.  
 Negative values can be used to make the notes bigger!  
 
+**Comparison between Tiny and Scale modifier (Tiny on Left, Scale on right):**   
+![TINY VS SCALE](https://github.com/user-attachments/assets/9044fde5-7c39-4e9f-a78d-1d38a26bb319)
+
+
+
 ### **TinyStrum, TinyStrumX, TinyStrumY, TinyStrumZ**  
 Same as tiny modifier but for the strums only.
 
