@@ -156,7 +156,7 @@ Use the "mult" submod to make the effect faster?
 ![BounceX](https://github.com/user-attachments/assets/4c3ef7fc-4afb-4333-8a96-14bbd2bb27b1)
 
 ### **CosBounceX, CosBounceY, CosBounceZ, CosBounceAngle, CosBounceScale, CosBounceSkewX, CosBounceSkewY**  
-Same as the Bounce modifier but uses tangent instead of sine.
+Same as the Bounce modifier but uses cosine instead of sine.
 
 ### **TanBounceX, TanBounceY, TanBounceZ, TanBounceAngle, TanBounceScale, TanBounceSkewX, TanBounceSkewY**  
 Same as the Bounce modifier but uses tangent instead of sine.
