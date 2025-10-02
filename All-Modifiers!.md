@@ -90,12 +90,12 @@ For tinting the notes or receptors.
 ### **Drunk, DrunkY, DrunkZ, DrunkAngle, DrunkAngleX, DrunkAngleY, DrunkScale, DrunkScaleX, DrunkScaleY, DrunkSkewX, DrunkSkewY**  
 Makes the notes sway from side to side!  
 Use the "speed" submod to change the speed of the effect. Default value is 1.  
-Use the "mult" submod to change the amplitude of the effect? Default value is 1  
+Use the "mult" submod to change the amplitude of the effect. Default value is 1  
 Use the "desync" submod to change the timing desync between each column. Default value is 0.2  
 Use the "time_add" submod to add to the internal timer. Useful for slowing or speeding up the effect dynamically.    
 Set the "timertype" submod to 1 to use beat time instead of song time.  
 Set the "sine" submod to 1 to use sine instead of cosine.  
-![Drunk](https://github.com/user-attachments/assets/bd37f7bf-85cb-489c-b074-c239702e3a84)
+![DrunkX v2](https://github.com/user-attachments/assets/1a1e7e14-769f-4322-98c5-e2d159bb8639)
 
 
 
@@ -233,14 +233,12 @@ A modifier which acts as a sort of hybrid between sudden and flip. The arrows st
 ### **Scale, ScaleX, ScaleY, ScaleZ, ScaleStrum, ScaleStrumX, ScaleStrumY, ScaleNote, ScaleNoteX, ScaleNoteY, ScaleHold**  
 Controls the scale of the notes! Bigger value means bigger notes!   
 
-
 ### **Tiny, TinyX, TinyY, TinyZ**  
 Makes the notes smaller. Value of 1 will *always* try to make the notes at 0 scale.  
 Negative values can be used to make the notes bigger!  
 
 **Comparison between Tiny and Scale modifier (Tiny on Left, Scale on right):**   
-![TINY VS SCALE](https://github.com/user-attachments/assets/9044fde5-7c39-4e9f-a78d-1d38a26bb319)
-
+![TINY VS SCALE](https://github.com/user-attachments/assets/7b018889-8622-48d2-9950-5639b12c3c31)
 
 
 ### **TinyStrum, TinyStrumX, TinyStrumY, TinyStrumZ**  
@@ -252,6 +250,20 @@ Same as tiny modifier but for the notes only.
 ### **TinyHold**  
 Same as tiny modifier but for the holds only.
 
+
+### **Mini**  
+Shrinks the receptors.  
+A value of 1.0 (100%) means half the size.  
+![Mini](https://github.com/user-attachments/assets/fac92754-04c6-4477-b4f9-ab935b93e7bd)
+
+
+### **Zoom, ZoomX, ZoomY**  
+Control the zoom amount of the entire playfield! Defaults to a value of 1.0 (100%).  
+Use the offset submods to control the zoom point.  
+![Zoom](https://github.com/user-attachments/assets/5bd0f739-489e-4c10-a780-c999c4dd01cb)
+
+
+
 ### **SkewX, SkewY** 
 Skews the entire playfield!  
 Note that 3D mode is required for it to be accurate.  
@@ -260,11 +272,7 @@ Note that 3D mode is required for it to be accurate.
 
 ### **NoteSkewX, NoteSkewY, StrumSkewX, StrumSkewY**  
 Makes the notes skew!  
-
 ![NoteSkew](https://github.com/user-attachments/assets/5ecdac94-aff4-4166-adb4-862e2a984c5d)
-
-
-![skew notes](https://github.com/user-attachments/assets/04b03272-5361-4423-8e53-6c910d5e0c9a)
 
 
 ### **Dizzy, Dizzy2**  
@@ -307,8 +315,8 @@ Same as the ConfusionOffset mods, but instead is only applied to the notes. Usef
 
 ### **RotateX, RotateY, RotateZ**  
 Rotates the playfield! Value is in degrees  
-Use the "offset_x" and "offset_y" submods to alter the point of rotation's position.  
-![Rotate modifiers](https://github.com/user-attachments/assets/ea920c5b-318d-45ac-b65b-e761e70357f4)
+Use the "offset_x" and "offset_y" and "offset_z" submods to move the point of rotation.   
+![Rotate modifiers](https://github.com/user-attachments/assets/4c8aac02-aab0-45f1-81b1-d48cdb79d36c)
 
 
 ### **StrumRotateX, StrumRotateY, StrumRotateZ**  
@@ -319,13 +327,10 @@ Same as the Rotate modifiers, but without rotating the incoming direction of the
 ### **NotesRotateX, NotesRotateY, NotesRotateZ**  
 Same as the Rotate modifiers, but without rotating the strums (only rotates the incoming direction of the notes). Can look kinda funky.
 
-### **Orient**  
+### **Orient, OrientX, OrientY, Orient2, OrientX2, OrientY2**  
 The arrows will face towards the direction of travel!  
-![orient](https://github.com/user-attachments/assets/75f38d87-9ca5-4791-8711-96054f242ed7)
-
-### **Orient2**  
-Same as Orient but instead notes will sample the mod math for their future position as opposed to relying on where they previously were.  
-In other words, does same thing but isn't affected by move mods anymore (more like orient from NotITG).
+The orient2 variant instead relies on the notes previous location instead of sampling the mod math (more optimized at the cost of less accurate).  
+![orient](https://github.com/user-attachments/assets/c67b8bf8-b190-4222-90b8-06c905290f8e)
 
 
 
@@ -393,18 +398,33 @@ Makes the position snap to the nearest value?
 ### **SnapStrum, SnapStrumX, SnapStrumY, SnapStrumZ**  
 Same as the Snap modifier but only for the strums.
 
+
 ### **Brake**  
 The notes slow down as they approach the receptors.  
 ![Brake](https://github.com/user-attachments/assets/5a58bec3-edab-405f-aae5-4f2f3741af91)
 
 ### **Boost**  
 The notes speed up as they approach the receptors.  
-(Note that the math may be adjusted at some point in the future to work without having to slow the speed right down)
+The "start" submod controls when the effect starts.  
+![Boostv2](https://github.com/user-attachments/assets/cb5b576d-dc1d-4774-acce-4ea0d68c1fd3)
+
+### **Old Boost**  
+The notes speed up as they approach the receptors.  
+This version uses the old math used in earlier versions of WITF.  
 ![Boost](https://github.com/user-attachments/assets/e90e438a-ad24-4ee5-8de9-8383b22b9c1e)
 
 ### **Wave**  
-The notes slow down and speed up as they approach the receptors?
-May be tweaked in the future to be more accurate to NotITG.
+The notes slow down and speed up as they approach the receptors.  
+
+### **Old Wave**  
+The notes slow down and speed up as they approach the receptors.  
+This version uses the old math used in earlier versions of WITF. Main difference being that the effect intensified the further the notes were.  
+
+### **Expand**  
+The scroll speed slows down and speeds up based on beat time.  
+![Expand](https://github.com/user-attachments/assets/d3aa8bc4-1061-4b78-aa1a-296e9167d45d)
+
+
 
 ### **SpiralHolds**  
 Makes the holds face the direction of travel. Useful for when a hold is coming from the side. Will also make the hold cover face towards the hold.  
