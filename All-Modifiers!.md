@@ -90,9 +90,9 @@ For tinting the notes or receptors.
 ### **Drunk, DrunkY, DrunkZ, DrunkAngle, DrunkAngleX, DrunkAngleY, DrunkScale, DrunkScaleX, DrunkScaleY, DrunkSkewX, DrunkSkewY**  
 Makes the notes sway from side to side!  
 Use the "speed" submod to change the speed of the effect. Default value is 1.  
-Use the "mult" submod to change the amplitude of the effect. Default value is 1  
+Use the "mult" submod to change the period of the effect. Default value is 1  
 Use the "desync" submod to change the timing desync between each column. Default value is 0.2  
-Use the "time_add" submod to add to the internal timer. Useful for slowing or speeding up the effect dynamically.    
+Use the "offset" submod to add to the internal timer. Useful for slowing or speeding up the effect dynamically.    
 Set the "timertype" submod to 1 to use beat time instead of song time.  
 Set the "sine" submod to 1 to use sine instead of cosine.  
 ![DrunkX v2](https://github.com/user-attachments/assets/1a1e7e14-769f-4322-98c5-e2d159bb8639)
@@ -133,13 +133,15 @@ Use the "speed" submod to control how fast the notes will shuffle (1 is every be
 Use the "mult" submod to control the amplitude of the effect? Default value is 1.  
 Use the "offset" submod to control the timing offset, based in beats. For example, if you want the effect to occur every 2nd beat, you can use the speed submod at a value of 0.5 (every 2 beats), and then add an offset of 1 (every 2nd beat). Default value is 0.  
 Set "alternate" submod to 0 to prevent it alternating from side to side on every beat (so it only bounces in one direction).  
+Use the "accel" and "total" submods to fine tune the movement of this modifier. Defaults are "0.2" and "0.5".
 ![Beat](https://github.com/user-attachments/assets/f35054ff-8a17-44ad-b54f-d24d0475e4ce)
 
 
 
 ### **Bumpy, BumpyX, BumpyY, BumpyAngle, BumpyAngleX, BumpyAngleY, BumpyScale, BumpySkewX, BumpySkewY, BumpySpeed**   
 A modifier that makes the notes take a more bumpy path towards the receptors. Basically a sine-wave motion.  
-Use the "mult" submod to make the effect faster?  
+Use the "mult" submod to control the period of the effect.  
+Use the "offset" submod to offset the entire effect.  
 ![Bumpy](https://github.com/user-attachments/assets/0627a603-6d21-4a4a-add9-7bace4e2f226)
 
 
@@ -152,7 +154,8 @@ Same as the Bumpy modifier but uses tangent instead of sine.
 
 ### **BounceX, BounceY, BounceZ, BounceAngle, BounceScale, BounceSkewX, BounceSkewY, BounceSpeed**  
 Similar to the Bumpy modifier but instead the notes bounce. Basically a sine-wave motion but only positive values / cut in half (so it creates a bouncing effect).  
-Use the "mult" submod to make the effect faster?  
+Use the "mult" submod to control the period.  
+Use the "offset" submod to offset the entire effect.  
 ![BounceX](https://github.com/user-attachments/assets/4c3ef7fc-4afb-4333-8a96-14bbd2bb27b1)
 
 ### **CosBounceX, CosBounceY, CosBounceZ, CosBounceAngle, CosBounceScale, CosBounceSkewX, CosBounceSkewY**  
@@ -163,71 +166,82 @@ Same as the Bounce modifier but uses tangent instead of sine.
 
 ### **ZigZag, ZigZagY, ZizZagZ, ZizZagAngle, ZizZagAngleX, ZizZagAngleY, ZizZagScale, ZizZagScaleX, ZizZagScaleY, ZizZagSkewX, ZizZagSkewY, ZizZagSpeed**   
 Makes the notes zigzag towards the receptors.  
-Use the "mult" submod to control the amplitude / speed?  
+Use the "mult" submod to control the period.  
+Use the "offset" submod to offset the entire effect.  
 ![ZigZag_fixed](https://github.com/user-attachments/assets/e714cba3-34ea-49b6-8428-b3e0050b454c)
 
 
 
 ### **Saw, SawY, SawZ, SawAngle, SawScale, SawScaleX, SawScaleY, SawSkewX, SawSkewY, SawSpeed**  
 Silly mod which makes the notes move towards the receptors in a sawtooth-wave motion.  
-Use the "mult" submod to control the amplitude / speed?   
-Note that there is a bug where the math because inverted past the receptors. This will eventually be fixed.   
+Use the "mult" submod to control the period.   
+Use the "offset" submod to offset the entire effect.    
 ![SawX_fixed](https://github.com/user-attachments/assets/e62c30aa-83f9-46d6-b042-a8bffc37f1cd)
 
 
 
 ### **Square, SquareY, SquareZ, SqaureAngle, SquareScale, SquareSkewX, SquareSkewY, SqaureSpeed**  
 Silly mod which makes the notes move towards the receptors in a square-wave motion.  
-Use the "mult" submod to control the amplitude / speed?  
+Use the "mult" submod to control the period.    
 Use the "xoffset" and "yoffset" submod to control the wave offsets.  
 ![Square](https://github.com/user-attachments/assets/e20d5552-d67f-427c-9a56-1e7b0bd93bcf)
 
 
 ### **Digital, DigitalY, DigitalZ, DigitalAngle, DigitalScale, DigitalSkewX, DigitalSkewY, DigitalSpeed**  
 Same as the bumpy modifier but with less resolution?  
-Use the "mult" submod to control the amplitude / speed?  
+Use the "mult" submod to control the period.    
 Use the "steps" submod to control the resolution.  
+Use the "offset" submod to offset the entire effect.  
 ![DigitalX](https://github.com/user-attachments/assets/19f6ce23-5568-4e1e-988d-d2209a6e1995)
 
 
 ### **SpiralX, SpiralY, SpiralZ, SpiralAngle, SpiralScale, SpiralSpeed**  
 Makes the notes spiral towards the receptors, kind of.  
-Use the "mult" submod for errr, something.  
-Set the "cos" submod to 1 to make it use cosine instead of sine. This submod exists for legacy support.
+Use the "mult" submod to control the period.    
+Use the "offset" submod to offset the entire effect.    
+Set the "altcurpos" submod to 1 to change which type of curPos to use in it's math.  
+Set the "cos" submod to 1 to make it use cosine instead of sine.  
 ![SpiralX](https://github.com/user-attachments/assets/8e37a31e-2e96-46e0-866b-1a866f8c2a8a)
 
 
 ### **SpiralCosX, SpiralCosY, SpiralCosZ, SpiralCosAngle, SpiralCosScale, SpiralCosSpeed**  
-Same as the Spiral Mod but uses Cosine instead of sine. Very useful to use alongside the regular sine variant to create a true spiral!
-Use the "mult" submod for errr, something.  
+Same as the Spiral Mod but uses Cosine instead of sine. Very useful to use alongside the regular sine variant to create a true spiral!  
 
 
 
 ### **Tornado, TornadoY, TornadoZ, TornadoScale, TornadoAngle**  
-Makes the notes approach the receptors in a tornado like fashion?
-Use the "speed" submod to control it's speed / mult / amplitude? Default value is 3.  
+Makes the notes approach the receptors in a tornado like fashion?  
+Use the "speed" submod to control it's speed / mult / amplitude? Default value is 3.    
+Use the "offset" submod to offset the entire effect.    
 ![Tornado](https://github.com/user-attachments/assets/5334048c-fdc4-4a89-a74b-1a55fc33d1a8)
 
 
-### **TanTornado, TanTornadoY, TanTornadoZ, TanTornadoScale, TanTornadoAngle**  
-Same as the regular Tornado modifier but uses tangent instead.
+### **TanTornado, TanTornadoY, TanTornadoZ, TanTornadoScale, TanTornadoAngle**    
+Same as the regular Tornado modifier but uses tangent instead.  
 
 ### **LinearX, LinearY, LinearZ, LinearAngle, LinearScale, LinearScaleX, LinearScaleY, LinearSkewX, LinearSkewY, LinearSpeed**  
 Uses the note's current distance from the receptors for it's math.   
 LinearY set to 1 is a useful way of removing the default scroll of the notes for example.     
+Use the "offset" submod to offset the entire effect.    
+Set the "altcurpos" submod to 1 to change which type of curPos to use in it's math.  
 ![LinearXZ](https://github.com/user-attachments/assets/b71649a1-a4f3-4d49-bd9f-ab0dd4801c3d)
 
 
 ### **CircX, CircY, CircZ, CircAngle, CircAngleX, CircAngleY, CircScale, CircScaleX, CircScaleY, CircSkewX, CircScaleY, CircSpeed**
 Similar to the linear mod but adds a bit of multiplication onto the math, curving it.   
+Use the "offset" submod to offset the entire effect.    
+Set the "altcurpos" submod to 1 to change which type of curPos to use in it's math.  
 ![CircXZ](https://github.com/user-attachments/assets/1c4c86be-7c34-4dfe-97a9-a44e1b32008c)
 
 
 ### **Attenuate, AttenuateY, AttenuateZ, AttenuateAngle, AttenuateSkewX, AttenuateSkewY**  
+Nptes curve away from the center.  
+Use the "offset" submod to offset the entire effect.    
 ![Attenuate](https://github.com/user-attachments/assets/9cc531c1-b359-4eec-b589-b05c4b4dad6a)
 
 ### **HourGlass, HourGlassY, HourGlassZ, HourGlassAngleX, HourGlassAngleY, HourGlassAngleZ, HourGlassSkewX, HourGlassSkewY, HourGlassScale, HourGlassScaleX, HourGlassScaleY**  
 A modifier which acts as a sort of hybrid between sudden and flip. The arrows start flipped before correcting themselves right before the strums.  
+Uses the same submods as Sudden.  
 ![HourGlassX](https://github.com/user-attachments/assets/813c0dfe-de59-4224-966e-b52cb8e03f05)
 
 ### **Scale, ScaleX, ScaleY, ScaleZ, ScaleStrum, ScaleStrumX, ScaleStrumY, ScaleNote, ScaleNoteX, ScaleNoteY, ScaleHold**  
@@ -341,15 +355,15 @@ So Upscroll becomes downscroll, and vice versa!
 
 
 ### **Invert**  
-[Left Down Up Right] will become [Down Left Right Up]  
+[Left Down Up Right] will become [Down Left Right Up]   
 ![Invert](https://github.com/user-attachments/assets/73499fcb-5594-434d-ab22-bfac3f1697da)
 
 ### **Flip**  
-[Left Down Up Right] will become [Right Up Down Left]  
+[Left Down Up Right] will become [Right Up Down Left]   
 ![Flip](https://github.com/user-attachments/assets/1c184519-565c-488a-9a70-df9405b9599b)
 
 ### **VideoGames**  
-[Left Down Up Right] will become [Left Up Down Right]
+[Left Down Up Right] will become [Left Up Down Right]   
 ![VideoGames](https://github.com/user-attachments/assets/f8077877-3ed5-4120-a0d7-df2cf207bda7)
 
 
@@ -373,13 +387,17 @@ Moves the strums towards the center, so a value of 1 means the notes are at the 
 Moves the strums towards the center of the screen on the x axis instead of the y axis.
 
 ### **Drive**  
-Applies the same math responsible for how the notes scroll to the receptors, onto the receptors! Feed it the correct value and you can create a driven drop! (The effect where the receptors approach the notes instead of the notes approaching the receptors)
+Applies the same math responsible for how the notes scroll to the receptors, onto the receptors!  
+Feed it the correct value and you can create a driven drop! (The effect where the receptors approach the notes instead of the notes approaching the receptors)
 
 ### **Drive2**
 Same as drive, but instead follows the path the notes take instead of going straight up.
 
 ### **Jump**
 Automatically does a driven drop which resets on every beat.  
+Use the "beat" submod to control how many beats to wait till resetting. Defaults to 1.   
+Use the "offset" submod to offset the timings. Defaults to 0  
+Use the "reversable" submod to control whether the reverse modifier will affect this modifier. Defaults to 1.   
 ![Jump](https://github.com/user-attachments/assets/5c7234c3-51d8-484a-a6e4-e7b0047acc79)
 
 
@@ -415,13 +433,19 @@ This version uses the old math used in earlier versions of WITF.
 
 ### **Wave**  
 The notes slow down and speed up as they approach the receptors.  
+Use the "offset" submod to offset the effect. Default is 0.    
+Use the "mult" submod to control the effect's period. Default is 1.      
+![Wave](https://github.com/user-attachments/assets/25f9ae89-522d-4c20-b642-fee256e32c2b)
+
 
 ### **Old Wave**  
 The notes slow down and speed up as they approach the receptors.  
-This version uses the old math used in earlier versions of WITF. Main difference being that the effect intensified the further the notes were.  
+This version uses the old math used in earlier versions of WITF. Main difference being that the effect intensified the further away the notes were.  
+Use the "mult" submod to control the effect's period. Default is 1.      
 
 ### **Expand**  
 The scroll speed slows down and speeds up based on beat time.  
+Use the "speed" submod to control how fast the effect is. Defaults to 1.  
 ![Expand](https://github.com/user-attachments/assets/d3aa8bc4-1061-4b78-aa1a-296e9167d45d)
 
 
@@ -449,7 +473,9 @@ Handles how Z Sorting is handled.
 0: Default z sorting  
 1: Adds every sprite to one big group which is then sorted (Allows for stacked playfields to be sorted properly)  
 This mod which can only be used by player 1.  
-Note: This modifier can cause some weird sorting behavior. This should be fixed in a later update.  
+Note: The z sorting method used may not be perfect when enabled. As such, you can use the following PlayState variables to fine tune how each note type is handled:   
+<img width="799" height="244" alt="zsort vars" src="https://github.com/user-attachments/assets/560b0ade-cf2e-487c-b84b-e3f56537ff59" />
+
 
 ### **3D**  
 Enables the 3D renderer for notes, allowing them to properly rotate in 3D!
@@ -464,7 +490,7 @@ Defines the culling behavior to use while in 3D mode.
 
 ### **ArrowPath**  
 Controls the opacity of the arrowpath.  
-The arrowpath is like a sustain is stuck at the receptors, used to visualize the path the notes take as they approach the receptors.  
+The arrowpath is like a sustain stuck at the receptors, used to visualize the path the notes take as they approach the receptors.  
 
 ### **ArrowPathWidth**  
 Controls the width of the arrowpath.  
@@ -490,11 +516,23 @@ Same as the SpiralHolds modifier but for the arrowpath.
 Same as the StraightHolds modifier but for the arrowpath.
 
 ### **ArrowPath_NotITG**  
-Changes the arrowpath to use drawLines instead of a hold. Not recommended as this method nukes performance.
+Changes the arrowpath to use drawLines instead of a hold. Not recommended as this method nukes performance.  
+Currently deprecated.  
 
 ### **CustomPath**  
 A modifier which allows you to use your own custom path!  
 See the dedicated help page for CustomPath for more information.  
+
+
+### **Cosecant**  
+When enabled, will replace all instances of Tan with Cosecant instead.  
+
+### **sinClip, cosClip, tanClip**  
+Controls the clipping of their respective waves when used in math.  
+
+### **sinOffset, cosOffset, cosecantOffset**  
+Controls the offset of their respective waves when used in math.  
+
 
 ***
 
@@ -527,6 +565,13 @@ Moves the target in pixels.
 ### **OldStealthHolds**  
 Use this modifier to swap to the old way holds were handled with stealth mods (appearing all as one!)  
 
+### **AntiNegativeScale**  
+When this modifier is enabled, will make the scale of the notes impossible to go negative.  
+
+### **PerspectiveOffsetX, PerspectiveOffsetY**  
+Offsets where the "center" is for the perspective math.  
+
+
 ### **MathCutOff**
 When the arrow's distance is greater then this number, it will not calculate any modifier math.  
 Very useful for optimization, especially with very long holds!  
@@ -540,6 +585,6 @@ Use the old way holds handled 3D render mode... where they didn't and just used 
 
 ### **CosecantX, CosecantY, CosecantZ, CosecantAngle, CosecantScale, CosecantScaleX, CosecantScaleY**  
 It's TanDrunk but alternates from side to side!  
-NOTE: THIS MOD MAY GET REPLACED IN THE FUTURE! (which is why it's not with the other modifiers near the top)
+These modifiers are obsolete due to the existence of the Cosecant modifier.
 
 ### **InvertModValues**
