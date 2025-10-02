@@ -260,6 +260,10 @@ Note that 3D mode is required for it to be accurate.
 
 ### **NoteSkewX, NoteSkewY, StrumSkewX, StrumSkewY**  
 Makes the notes skew!  
+
+![NoteSkew](https://github.com/user-attachments/assets/5ecdac94-aff4-4166-adb4-862e2a984c5d)
+
+
 ![skew notes](https://github.com/user-attachments/assets/04b03272-5361-4423-8e53-6c910d5e0c9a)
 
 
