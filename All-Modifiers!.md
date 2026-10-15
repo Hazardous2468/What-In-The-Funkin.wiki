@@ -523,6 +523,11 @@ Currently deprecated.
 A modifier which allows you to use your own custom path!  
 See the dedicated help page for CustomPath for more information.  
 
+### **OldCustomPath**  
+A modifier which allows you to use your own custom path!  
+This is the old version for legacy support.
+See the dedicated help page for CustomPath for more information.  
+
 
 ### **Cosecant**  
 When enabled, will replace all instances of Tan with Cosecant instead.  
