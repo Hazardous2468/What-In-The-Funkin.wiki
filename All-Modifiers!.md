@@ -307,7 +307,8 @@ Best used with 3D mod for accurate rotations.
 
 
 ### **Confusion**  
-Makes the strums spin!  
+Makes the strums spin constantly!  
+Works like: `notes.angle = songPosition`   
 ![Confusion](https://github.com/user-attachments/assets/dc36e89d-5ac2-4178-8a5a-cdd9e880ae9e)
 
 ### **AngleX, AngleY, AngleZ**  
