@@ -100,24 +100,23 @@ Set the "sine" submod to 1 to use sine instead of cosine.
 ![DrunkX v2](https://github.com/user-attachments/assets/1a1e7e14-769f-4322-98c5-e2d159bb8639)
 
 
-
-### **TanDrunk, TanDrunkY, TanDrunkZ, TanDrunkAngle**  
+### **TanDrunk, TanDrunkY, TanDrunkZ, TanDrunkAngle, TanDrunkAngleX, TanDrunkAngleY, TanDrunkScale, TanDrunkScaleX, TanDrunkScaleY, TanDrunkSkewX, TanDrunkSkewY**  
 Same as the drunk modifier but instead uses tangent for it's math.  
 ![TanDrunkX](https://github.com/user-attachments/assets/154cacf6-54de-41e7-8d1f-3f96f46e77b3)
 
 
 
-### **Tipsy, TipsyX, TipsyZ, TipsyAngle, TipsyScale, TipsySkewX, TipsySkewY**  
+### **Tipsy, TipsyX, TipsyZ, TipsyAngle, TipsyAngleX, TipsyAngleY, TipsyScale, TipsyScaleX, TipsyScaleY, TipsySkewX, TipsySkewY**  
 Makes the receptors a bit tipsy (makes them move up and down)  
 ![Tipsy](https://github.com/user-attachments/assets/e39ec58f-f717-4e10-ae08-58cb8badee0c)
 
-### **TanTipsy, TanTipsyX, TanTipsyZ, TanTipsyAngle, TanTipsyScale**  
+### **TanTipsy, TanTipsyX, TanTipsyZ, TanTipsyAngle, TanTipsyAngleX, TanTipsyAngleY, TanTisypScale, TanTipsyScaleX, TanTipsyScaleY**  
 Same as tipsy, but uses tangent for it's math.  
 ![TanTipsy](https://github.com/user-attachments/assets/93b799e0-d162-4b63-a9d0-45e8e726f857)
 
 
 
-### **WaveyX, WaveyY, WaveyZ, WaveyAngle, WaveyScale, WaveyScaleX, WaveyScaleY, WaveySkewX, WaveySkewY**  
+### **WaveyX, WaveyY, WaveyZ, WaveyAngle, WaveyAngleX, WaveyAngleY, WaveyScale, WaveyScaleX, WaveyScaleY, WaveySkewX, WaveySkewY**  
 Makes the strums move like a wave. Similar to drunk but doesn't apply to the notes.  
 Use the "speed" submod to change the speed of the effect. Default value is 1   
 Use the "desync" submod to change the timing desync between each column.  Default value is 0.2    
@@ -125,7 +124,7 @@ Use the "time_add" submod to add to the internal timer. Useful for slowing or sp
 ![WaveyX](https://github.com/user-attachments/assets/9acda721-ee0a-4400-b717-6022cf3bb351)
 
 
-### **TanWaveyX, TanWaveyY, TanWaveyZ, TanWaveyAngle, TanWaveyScale, TanWaveySkewX, TanWaveySkewY**  
+### **TanWaveyX, TanWaveyY, TanWaveyZ, TanWaveyAngle, TanWaveyAngleX, TanWaveyAngleY, TanWaveyScale, TanWaveyScaleX, TanWaveyScaleY, TanWaveySkewX, TanWaveySkewY**  
 Same as the Wavey modifiers but uses tangent instead.
 
 
@@ -135,35 +134,38 @@ Use the "speed" submod to control how fast the notes will shuffle (1 is every be
 Use the "mult" submod to control the amplitude of the effect? Default value is 1.  
 Use the "offset" submod to control the timing offset, based in beats. For example, if you want the effect to occur every 2nd beat, you can use the speed submod at a value of 0.5 (every 2 beats), and then add an offset of 1 (every 2nd beat). Default value is 0.  
 Set "alternate" submod to 0 to prevent it alternating from side to side on every beat (so it only bounces in one direction).  
+Set the "altCurPos" submod to 1 to change which type of curPos to use in it's math.   
 Use the "accel" and "total" submods to fine tune the movement of this modifier. Defaults are "0.2" and "0.5".
 ![Beat](https://github.com/user-attachments/assets/f35054ff-8a17-44ad-b54f-d24d0475e4ce)
 
 
 
-### **Bumpy, BumpyX, BumpyY, BumpyAngle, BumpyAngleX, BumpyAngleY, BumpyScale, BumpySkewX, BumpySkewY, BumpySpeed**   
+### **Bumpy, BumpyX, BumpyY, BumpyAngle, BumpyAngleX, BumpyAngleY, BumpyScale, BumpyScaleX, BumpyScaleY, BumpySkewX, BumpySkewY, BumpySpeed**   
 A modifier that makes the notes take a more bumpy path towards the receptors. Basically a sine-wave motion.  
 Use the "mult" submod to control the period of the effect.  
 Use the "offset" submod to offset the entire effect.  
+Set the "altCurPos" submod to 1 to change which type of curPos to use in it's math.   
 ![Bumpy](https://github.com/user-attachments/assets/0627a603-6d21-4a4a-add9-7bace4e2f226)
 
 
 
-### **CosBumpy, CosBumpyX, CosBumpyY, CosBumpyAngle, CosBumpyAngleX, CosBumpyAngleY, CosBumpyScale, CosBumpySkewX, CosBumpySkewY**  
+### **CosBumpy, CosBumpyX, CosBumpyY, CosBumpyAngle, CosBumpyAngleX, CosBumpyAngleY, CosBumpyScale, CosBumpyScaleX, CosBumpyScaleY, CosBumpySkewX, CosBumpySkewY**  
 Same as the Bumpy modifier but uses cosine instead of sine. Will also move the receptors.  
 
-### **TanBumpy, TanBumpyX, TanBumpyY, TanBumpyAngle, TanBumpyScale, TanBumpySkewX, TanBumpySkewY**  
+### **TanBumpy, TanBumpyX, TanBumpyY, TanBumpyAngle, TanBumpyAngleX, TanBumpyAngleY, TanBumpyScale, TanBumpyScaleX, TanBumpyScaleY, TanBumpySkewX, TanBumpySkewY**  
 Same as the Bumpy modifier but uses tangent instead of sine.  
 
-### **BounceX, BounceY, BounceZ, BounceAngle, BounceScale, BounceSkewX, BounceSkewY, BounceSpeed**  
+### **BounceX, BounceY, BounceZ, BounceAngle, BounceAngleX, BounceAngleY, BounceScale, BounceScaleX, BounceScaleY, BounceSkewX, BounceSkewY, BounceSpeed**  
 Similar to the Bumpy modifier but instead the notes bounce. Basically a sine-wave motion but only positive values / cut in half (so it creates a bouncing effect).  
 Use the "mult" submod to control the period.  
-Use the "offset" submod to offset the entire effect.  
+Use the "offset" submod to offset the entire effect.   
+Set the "altCurPos" submod to 1 to change which type of curPos to use in it's math.   
 ![BounceX](https://github.com/user-attachments/assets/4c3ef7fc-4afb-4333-8a96-14bbd2bb27b1)
 
-### **CosBounceX, CosBounceY, CosBounceZ, CosBounceAngle, CosBounceScale, CosBounceSkewX, CosBounceSkewY**  
+### **CosBounceX, CosBounceY, CosBounceZ, CosBounceAngle, CosBounceAngleX, CosBounceAngleY, CosBounceScale, CosBounceScaleX, CosBounceScaleY, CosBounceSkewX, CosBounceSkewY**  
 Same as the Bounce modifier but uses cosine instead of sine.
 
-### **TanBounceX, TanBounceY, TanBounceZ, TanBounceAngle, TanBounceScale, TanBounceSkewX, TanBounceSkewY**  
+### **TanBounceX, TanBounceY, TanBounceZ, TanBounceAngle, TanBounceAngleX, TanBounceAngleY, TanBounceScale, TanBounceSkewX, TanBounceSkewY**  
 Same as the Bounce modifier but uses tangent instead of sine.
 
 ### **ZigZag, ZigZagY, ZizZagZ, ZizZagAngle, ZizZagAngleX, ZizZagAngleY, ZizZagScale, ZizZagScaleX, ZizZagScaleY, ZizZagSkewX, ZizZagSkewY, ZizZagSpeed**   
@@ -174,7 +176,7 @@ Use the "offset" submod to offset the entire effect.
 
 
 
-### **Saw, SawY, SawZ, SawAngle, SawScale, SawScaleX, SawScaleY, SawSkewX, SawSkewY, SawSpeed**  
+### **Saw, SawY, SawZ, SawAngle, SawAngleX, SawAngleY, SawScale, SawScaleX, SawScaleY, SawSkewX, SawSkewY, SawSpeed**  
 Silly mod which makes the notes move towards the receptors in a sawtooth-wave motion.  
 Use the "mult" submod to control the period.   
 Use the "offset" submod to offset the entire effect.    
@@ -182,14 +184,14 @@ Use the "offset" submod to offset the entire effect.
 
 
 
-### **Square, SquareY, SquareZ, SqaureAngle, SquareScale, SquareSkewX, SquareSkewY, SqaureSpeed**  
+### **Square, SquareY, SquareZ, SqaureAngle, SqaureAngleX, SqaureAngleY, SquareScale, SquareScaleX, SquareScaleY, SquareSkewX, SquareSkewY, SqaureSpeed**  
 Silly mod which makes the notes move towards the receptors in a square-wave motion.  
 Use the "mult" submod to control the period.    
 Use the "xoffset" and "yoffset" submod to control the wave offsets.  
 ![Square](https://github.com/user-attachments/assets/e20d5552-d67f-427c-9a56-1e7b0bd93bcf)
 
 
-### **Digital, DigitalY, DigitalZ, DigitalAngle, DigitalScale, DigitalSkewX, DigitalSkewY, DigitalSpeed**  
+### **Digital, DigitalY, DigitalZ, DigitalAngle, DigitalAngleX, DigitalAngleY, DigitalScale, DigitalScaleX, DigitalScaleY, DigitalSkewX, DigitalSkewY, DigitalSpeed**  
 Same as the bumpy modifier but with less resolution?  
 Use the "mult" submod to control the period.    
 Use the "steps" submod to control the resolution.  
@@ -197,7 +199,7 @@ Use the "offset" submod to offset the entire effect.
 ![DigitalX](https://github.com/user-attachments/assets/19f6ce23-5568-4e1e-988d-d2209a6e1995)
 
 
-### **SpiralX, SpiralY, SpiralZ, SpiralAngle, SpiralScale, SpiralSpeed**  
+### **SpiralX, SpiralY, SpiralZ, SpiralAngle, SpiralAngleX, SpiralAngleY, SpiralScale, SpiralScaleX, SpiralScaleY, SpiralSkewX, SpiralSkewY, SpiralSpeed**  
 Makes the notes spiral towards the receptors, kind of.  
 Use the "mult" submod to control the period.    
 Use the "offset" submod to offset the entire effect.    
@@ -206,12 +208,12 @@ Set the "cos" submod to 1 to make it use cosine instead of sine.
 ![SpiralX](https://github.com/user-attachments/assets/8e37a31e-2e96-46e0-866b-1a866f8c2a8a)
 
 
-### **SpiralCosX, SpiralCosY, SpiralCosZ, SpiralCosAngle, SpiralCosScale, SpiralCosSpeed**  
-Same as the Spiral Mod but uses Cosine instead of sine. Very useful to use alongside the regular sine variant to create a true spiral!  
+### **SpiralCosX, SpiralCosY, SpiralCosZ, SpiralCosAngle, SpiralCosAngleX, SpiralCosAngleY, SpiralCosScale, SpiralCosScaleX, SpiralCosScaleY, SpiralCosSkewX, SpiralCosSkewY, SpiralCosSpeed**  
+Same as the Spiral Mod but uses cosine instead of sine. Very useful to use alongside the regular sine variant to create a true spiral!  
 
 
 
-### **Tornado, TornadoY, TornadoZ, TornadoScale, TornadoAngle**  
+### **Tornado, TornadoY, TornadoZ, TornadoScale, TornadoScaleX, TornadoScaleY, TornadoAngle, TornadoAngleX, TornadoAngleY**  
 Makes the notes approach the receptors in a tornado like fashion?  
 Use the "speed" submod to control it's speed / mult / amplitude? Default value is 3.    
 Use the "offset" submod to offset the entire effect.    
@@ -236,9 +238,31 @@ Set the "altcurpos" submod to 1 to change which type of curPos to use in it's ma
 ![CircXZ](https://github.com/user-attachments/assets/1c4c86be-7c34-4dfe-97a9-a44e1b32008c)
 
 
-### **Attenuate, AttenuateY, AttenuateZ, AttenuateAngle, AttenuateSkewX, AttenuateSkewY**  
-Nptes curve away from the center.  
+### **ParabolaX, ParabolaY, ParabolaZ, ParabolaAngle, ParabolaAngleX, ParabolaAngleY, ParabolaScale, ParabolaScaleX, ParabolaScaleY, ParabolaSkewX, ParabolaSkewY**
 Use the "offset" submod to offset the entire effect.    
+Set the "altcurpos" submod to 1 to change which type of curPos to use in it's math.  
+<img width="730" height="677" alt="ParabolaX" src="https://github.com/user-attachments/assets/2f9c36f3-0557-475c-8fb2-0a683e376e56" />
+
+
+### **CubicX, CubicY, CubicZ, CubicAngle, CubicAngleX, CubicAngleY, CubicScale, CubicScaleX, CubicScaleY, CubicSkewX, CubicSkewY**
+Use the "offset" submod to offset the entire effect.    
+Set the "altcurpos" submod to 1 to change which type of curPos to use in it's math.  
+<img width="730" height="677" alt="CubicX" src="https://github.com/user-attachments/assets/6a6faa5c-a85f-4809-9314-2d2399eeaf23" />
+
+
+### **AsymptoteX, AsymptoteY, AsymptoteZ, AsymptoteAngle, AsymptoteAngleX, AsymptoteAngleY, AsymptoteScale, AsymptoteScaleX, AsymptoteScaleY, AsymptoteSkewX, AsymptoteSkewY**
+Use the "offset" submod to offset the entire effect.   
+Use the "doLaneOffset" submod to change how the effect interacts with arrow direction.   
+Use the "magnitude" submod to change the size of the effect.   
+Set the "altcurpos" submod to 1 to change which type of curPos to use in it's math.  
+<img width="540" height="452" alt="Asymptote" src="https://github.com/user-attachments/assets/4abf4e0d-cc66-442b-b835-19058e70c8a4" />
+
+
+
+### **Attenuate, AttenuateY, AttenuateZ, AttenuateAngle, AttenuateAngleX, AttenuateAngleY, AttenuateScale, AttenuateScaleX, AttenuateScaleY, AttenuateSkewX, AttenuateSkewY**  
+Notes curve away from the center.  
+Use the "offset" submod to offset the entire effect.    
+Set the "altCurPos" submod to 1 to change which type of curPos to use in it's math.   
 ![Attenuate](https://github.com/user-attachments/assets/9cc531c1-b359-4eec-b589-b05c4b4dad6a)
 
 ### **HourGlass, HourGlassY, HourGlassZ, HourGlassAngleX, HourGlassAngleY, HourGlassAngleZ, HourGlassSkewX, HourGlassSkewY, HourGlassScale, HourGlassScaleX, HourGlassScaleY**  
@@ -317,7 +341,9 @@ Works like: `notes.angle = songPosition`
 Rotates the strums by this modifiers value.  
 Mod value is in degrees, so AngleZ set to 180 will rotate the arrows 180 degrees (upside down).  
 To have proper rotation on the Y and X axis, use the 3D modifier.
-Note that in versions before v0.8.0a, this modifier didn't exist, and confusion offset mods where in degrees instead.
+Note that in versions before v0.8.0a, this modifier didn't exist, and confusion offset mods where in degrees instead.   
+<img width="666" height="708" alt="Angle" src="https://github.com/user-attachments/assets/8c4864f5-2214-4148-b89e-b6f4f5cceeb3" />
+
 
 ### **NotesAngleX, NotesAngleY, NotesAngleZ**  
 Same as the the regular Angle mods, but instead is only applied to the notes. Useful for making the strums spin without screwing up arrow direction.  
@@ -343,6 +369,10 @@ Same as the Rotate modifiers, but without rotating the incoming direction of the
 
 ### **NotesRotateX, NotesRotateY, NotesRotateZ**  
 Same as the Rotate modifiers, but without rotating the strums (only rotates the incoming direction of the notes). Can look kinda funky.
+
+### **RotatingX, RotatingY, RotatingZ**  
+An experimental modifier that applies the rotate math based on the note's curPos.
+
 
 ### **Orient, OrientX, OrientY, Orient2, OrientX2, OrientY2**  
 The arrows will face towards the direction of travel!  
@@ -591,7 +621,7 @@ Disables a small optimization with holds. You shouldn't really need this mod tbh
 ### **Old3DHolds**  
 Use the old way holds handled 3D render mode... where they didn't and just used the scale trick to fake it instead.
 
-### **CosecantX, CosecantY, CosecantZ, CosecantAngle, CosecantScale, CosecantScaleX, CosecantScaleY**  
+### **CosecantX, CosecantY, CosecantZ, CosecantAngle, CosecantScale, CosecantScaleX, CosecantScaleY, CosecantSkewX, CosecantSkewY**  
 It's TanDrunk but alternates from side to side!  
 These modifiers are obsolete due to the existence of the Cosecant modifier.
 
