@@ -84,7 +84,9 @@ Use the "offset" submod to offset the entire effect, pushing it to happen earlie
 Use the "stealthpastreceptors" submod to make this modifier still work past the receptors.  
 
 ### **NoteRed, NoteGreen, NoteBlue, StrumRed, StrumGreen, StrumBlue**  
-For tinting the notes or receptors.
+For tinting the notes or receptors.   
+Values range between 0.0 - 1.0.  
+So for example, using the noteRed modifier, a value of 1.0 means no change visually, but a value of 0.0 means removing all red from the note.   
 
 
 ### **Drunk, DrunkY, DrunkZ, DrunkAngle, DrunkAngleX, DrunkAngleY, DrunkScale, DrunkScaleX, DrunkScaleY, DrunkSkewX, DrunkSkewY**  
