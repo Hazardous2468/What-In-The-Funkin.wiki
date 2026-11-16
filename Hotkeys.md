@@ -1,5 +1,7 @@
 ### Press CTRL in freeplay to open the Meta Mods menu!
 
+### Press '8' in a song (can be rebound in options) to quickly reload any loaded lua files.
+
 ### Pause Hotkeys:
 - Press 4 in the pause screen to toggle practice mode.  
 - Press 5 in the pause screen to toggle botplay.  
@@ -15,3 +17,4 @@
 * CTRL + I to toggle the song position information.
 * CTRL + M to toggle the mods information.
 * CTRL + T to toggle the tweens information. Note that this isn't affected by CTRL+H as this is rarely used and just adds clutter.
+
