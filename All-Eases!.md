@@ -206,7 +206,7 @@ Shoutouts to: https://xerool.github.io/mirin-template/docs/eases.html
 # Ease Constructors (added in v0.9a):
 
 ### **flip(ease)**   
-Will flip the ease provided, so that it starts at the end and goes towards the start (from 1 -> 0 instaed of 0 -> 1).  
+Will flip the ease provided, so that it starts at the end and goes towards the start (from 1 -> 0 instead of 0 -> 1).  
 Usage Example: flip(outExpo)     
 
 
