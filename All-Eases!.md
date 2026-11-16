@@ -211,7 +211,7 @@ Usage Example: flip(outExpo)
 
 
 ### **merge(ease1, ease2)**   
-Will attempt to merge the two eases.    
+Will merge the two eases together by having the first half of the ease be ease1, then the second half be ease2. 
 Usage Example: merge(inExpo, outElastic)     
 
 
@@ -221,8 +221,18 @@ Usage Example: lerp(impulse, tap)
 
 
 ### **blend(ease1, ease2)**   
-Will blend two eases together. Very similar to lerp but slightly different logic.      
+Will blend two eases together. Very similar to lerp but slightly different logic. From Mirin Template.      
 Usage Example: lerp(impulse, tap)   
+
+
+### **warp(ease1, ease2)** (added in v1.1.3)   
+The second ease modifies the time value for the first ease.   
+Usage Example: warp(outBack, inOutExpo)   
+
+
+### **return(ease)** (added in v1.1.3)   
+After completion, the ease will then go backwards and return back to it's starting point.   
+Usage Example: reverse(outBack)   
 
 
 ### **slice(ease, startPoint, endPoint)** (added in v1.1.3)   
