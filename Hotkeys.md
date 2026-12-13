@@ -6,12 +6,11 @@
 - Press '4' in the pause screen to toggle botplay.  
 - Press '5' in the pause screen to toggle practice mode.  
  
-Note that you can click on the TimeBar with your mouse to move around the song. This will only work with Botplay or Practice enabled, however.
-
 ### The following require practice mode or botplay to be active:  
 - Press '2' midsong to skip forward! Hold Ctrl to go backwards, and shift to jump further!  
 - Press '4' midsong to skip to the very start.  
 - Press '5' midsong to skip to right before the end.  
+- Clicking the time bar in the pause menu will jump to that position in the song. You can also drag.
 
 
 ### Debug information hotkeys:
