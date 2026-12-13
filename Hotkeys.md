@@ -4,7 +4,8 @@
 
 ### Pause Hotkeys:
 - Press '4' in the pause screen to toggle practice mode.  
-- Press '5' in the pause screen to toggle botplay.  
+- Press '5' in the pause screen to toggle botplay.   
+
 Note that you can click on the TimeBar with your mouse to move around the song. This will only work with Botplay or Practice enabled, however.
 
 ### The following require practice mode or botplay to be active:  
